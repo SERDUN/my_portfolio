@@ -40,13 +40,17 @@ than usual.
 - **A fact can be on several pages.** A project appears on its own page, in the list and possibly on
   the home page, and the previous project links to it as "Next project". Search `site/` for the old
   text before you finish. Counts ("13 projects", "9+ years", "6 screens") are plain text too.
-- **URLs** are absolute paths without a trailing slash or `index.html`: `/uk/portfolio/10`. Do not
+- **URLs** are absolute paths without a trailing slash or `index.html`: `/uk/portfolio/portaphone`. Do not
   change a published URL without a `301` line in `site/_redirects`.
 - **New page:** copy the closest existing one in both languages, then update the title, description,
   canonical, `hreflang`, Open Graph tags, the language links and `sitemap.xml`.
 - **New project:** a new page, plus its card in both lists, the filter counts, the totals and the
   "Next project" chain.
-- **Images:** WebP in `site/images/<project>/`, at most 300 KB, with a useful `alt`. Images are cached
+- **Search data:** titles up to 70 characters, descriptions 40 to 170. The home and project pages carry JSON-LD
+  in `<head>`; keep it equal to the visible text.
+- **Images:** WebP in `site/images/<project>/`, at most 300 KB, with an `alt` that says what the screen
+  shows, or an empty one when the text beside it already names it. Screenshots have `-300` and `-480`
+  copies for `srcset`. Images are cached
   for a week and fonts for a year, so give a changed file a new name.
 - **Styles:** use the tokens (`var(--accent)`, `t-*` classes). Both themes must keep working. Mobile
   first; breakpoints are 451 px and 801 px, plus 601 px and 1001 px on the home page and for the CV button.
