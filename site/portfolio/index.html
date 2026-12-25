@@ -7,7 +7,7 @@
     </script>
     <link href="https://fonts.googleapis.com" rel="preconnect"/>
     <link crossorigin href="https://fonts.gstatic.com" rel="preconnect"/>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500&amp;family=Manrope:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400&amp;family=Playfair+Display:wght@400;500&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400&amp;family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet"/>
     <link href="/styles.css" rel="stylesheet"/>
     <script src="/theme.js" defer></script>
     <title>Projects · Dmytro Serdun</title>
@@ -26,20 +26,22 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
   </head>
   <body>
+    <a class="skip-link t-label-large" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="content-width site-header__row">
         <a class="site-header__wordmark t-title-large" aria-label="Dmytro Serdun, home page" href="/">Dmytro Serdun</a>
         <nav class="site-header__nav" aria-label="Main navigation">
-          <a class="nav-link t-title-small" href="/">Home</a>
+          <a class="nav-link t-title-small" href="/#experience">Experience</a>
           <a class="nav-link nav-link--selected t-title-small" aria-current="page" href="/portfolio">Projects</a>
+          <a class="nav-link t-title-small" href="/#skills">Skills</a>
           <a class="nav-link t-title-small" href="/contacts">Contact</a>
         </nav>
         <div class="site-header__actions">
           <div class="language-toggle" role="group" aria-label="Language">
             <a class="language-toggle__pill language-toggle__pill--selected t-label-small" hreflang="en" lang="en" aria-label="EN, English" aria-current="true" href="/portfolio">EN</a>
-            <a class="language-toggle__pill t-label-small" hreflang="uk" lang="uk" aria-label="UK, Українська" href="/uk/portfolio">UK</a>
+            <a class="language-toggle__pill t-label-small" hreflang="uk" lang="uk" aria-label="UA, Українська" href="/uk/portfolio">UA</a>
           </div>
-          <a class="round-button language-toggle-compact t-label-small" hreflang="uk" aria-label="EN, switch language to Українська" href="/uk/portfolio">EN</a>
+          <a class="round-button language-toggle-compact t-label-small" hreflang="uk" aria-label="UA, switch language to Українська" href="/uk/portfolio">UA</a>
           <button class="round-button theme-button" type="button" data-theme-toggle aria-label="Switch theme" title="Switch theme">
             <svg class="icon theme-button__icon theme-button__icon--system" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="20px" height="20px">
               <path d="m19 9 1.25-2.75L23 5l-2.75-1.25L19 1l-1.25 2.75L15 5l2.75 1.25L19 9zm-7.5.5L9 4 6.5 9.5 1 12l5.5 2.5L9 20l2.5-5.5L17 12l-5.5-2.5zM19 15l-1.25 2.75L15 19l2.75 1.25L19 23l1.25-2.75L23 19l-2.75-1.25L19 15z"></path>
@@ -51,7 +53,7 @@
               <path d="M12.01 12c0-3.57 2.2-6.62 5.31-7.87.89-.36.75-1.69-.19-1.9-1.1-.24-2.27-.3-3.48-.14-4.51.6-8.12 4.31-8.59 8.83C4.44 16.93 9.13 22 15.01 22c.73 0 1.43-.08 2.12-.23.95-.21 1.1-1.53.2-1.9A8.46 8.46 0 0 1 12.01 12z"></path>
             </svg>
           </button>
-          <a class="pill pill--ink pill--compact t-label-large site-header__cv" rel="noopener" href="https://drive.google.com/file/d/1k1ToNQdIbi_jLq9UgeO7i1JdntXrmkbI/view?usp=sharing" target="_blank"><span>Download CV</span></a>
+          <a class="pill pill--outline pill--compact t-label-large site-header__cv" rel="noopener" href="https://drive.google.com/file/d/1k1ToNQdIbi_jLq9UgeO7i1JdntXrmkbI/view?usp=sharing" target="_blank"><span>Open CV</span></a>
           <button class="round-button site-header__menu" popovertarget="mobile-menu" aria-label="Open menu" title="Open menu">
             <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="20px" height="20px">
               <path d="M4 18h16c.55 0 1-.45 1-1s-.45-1-1-1H4c-.55 0-1 .45-1 1s.45 1 1 1zm0-5h16c.55 0 1-.45 1-1s-.45-1-1-1H4c-.55 0-1 .45-1 1s.45 1 1 1zM3 7c0 .55.45 1 1 1h16c.55 0 1-.45 1-1s-.45-1-1-1H4c-.55 0-1 .45-1 1z"></path>
@@ -60,7 +62,7 @@
         </div>
       </div>
     </header>
-    <main class="site-main">
+    <main class="site-main" id="main">
       <section class="content-width projects">
         <div class="projects__header">
           <div class="page-intro">
@@ -83,9 +85,9 @@
           </div>
         </div>
         <div class="projects__grid">
-          <a class="project-card project-card--horizontal" aria-label="PortaPhone (WebTrit). White-label VoIP softphone for iOS, Android and Web: calls over WebRTC, chat, voicemail and presence. Flutter. Kotlin, WebRTC, SIP, Janus, BLoC, Drift, auto_route, Patrol, GitHub Actions" data-platform="flutter" href="/portfolio/10">
+          <a class="project-card project-card--horizontal" data-platform="flutter" href="/portfolio/10">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="PortaPhone (WebTrit)" loading="lazy" src="/images/porta_phone/scr1.webp"/>
@@ -95,7 +97,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">PortaPhone (WebTrit)</h3>
+                <h2 class="project-card__name t-headline-small">PortaPhone (WebTrit)</h2>
                 <span class="platform-tag platform-tag--flutter t-label-small">FLUTTER</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">White-label VoIP softphone for iOS, Android and Web: calls over WebRTC, chat, voicemail and presence</p>
@@ -109,9 +111,9 @@
               <p class="project-card__stores t-label-medium">Google Play · App Store · GitHub</p>
             </div>
           </a>
-          <a class="project-card project-card--horizontal" aria-label="webtrit_callkeep. Federated Flutter plugin that hands VoIP calls to Android Telecom and iOS CallKit. Flutter. Kotlin, Android Telecom, ConnectionService, Foreground services, CallKit, PushKit" data-platform="flutter" href="/portfolio/11">
+          <a class="project-card project-card--horizontal" data-platform="flutter" href="/portfolio/11">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="webtrit_callkeep" loading="lazy" src="/images/callkeep/scr1.webp"/>
@@ -121,7 +123,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">webtrit_callkeep</h3>
+                <h2 class="project-card__name t-headline-small">webtrit_callkeep</h2>
                 <span class="platform-tag platform-tag--flutter t-label-small">FLUTTER</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">Federated Flutter plugin that hands VoIP calls to Android Telecom and iOS CallKit</p>
@@ -135,9 +137,9 @@
               <p class="project-card__stores t-label-medium">GitHub</p>
             </div>
           </a>
-          <a class="project-card project-card--horizontal" aria-label="Alias AI. Party word game in 23 languages, offline or in online rooms with voice chat. Flutter. WebSocket, Voice chat, Localization" data-platform="flutter" href="/portfolio/12">
+          <a class="project-card project-card--horizontal" data-platform="flutter" href="/portfolio/12">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="Alias AI" loading="lazy" src="/images/alias_ai/scr1.webp"/>
@@ -147,7 +149,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">Alias AI</h3>
+                <h2 class="project-card__name t-headline-small">Alias AI</h2>
                 <span class="platform-tag platform-tag--flutter t-label-small">FLUTTER</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">Party word game in 23 languages, offline or in online rooms with voice chat</p>
@@ -160,9 +162,9 @@
               <p class="project-card__stores t-label-medium">Google Play</p>
             </div>
           </a>
-          <a class="project-card project-card--horizontal" aria-label="Portfolio. Place where current skills are described and what has been done is demonstrated. Flutter. BLoC, Web, Lottie, Octo image, Url launcher, get_it, injectable, json_annotation" data-platform="flutter" href="/portfolio/0">
+          <a class="project-card project-card--horizontal" data-platform="flutter" href="/portfolio/0">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="Portfolio" loading="lazy" src="/images/pt/scr1.webp"/>
@@ -172,7 +174,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">Portfolio</h3>
+                <h2 class="project-card__name t-headline-small">Portfolio</h2>
                 <span class="platform-tag platform-tag--flutter t-label-small">FLUTTER</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">Place where current skills are described and what has been done is demonstrated</p>
@@ -186,9 +188,9 @@
               <p class="project-card__stores t-label-medium">GitHub</p>
             </div>
           </a>
-          <a class="project-card project-card--horizontal" aria-label="Alias. 'Alias or Charades - guess word board game is a new free version of the world-famous activity Alias board game. The objective of Alias is to explain words to team members. For each word thats correctly guessed by one of your teammates, your team gets a point. Our app lets you play Alias anywhere without a ton of paper cards and a board.  Now you could add set on any language. Play your own sets with your friends or share it to all word. Cool, isn’t it? Check it out here: https://getalias.co/ The best feature of free Alias is its themed sets of words. We’ve already prepared Space, Party and Food sets. We’re planning to make lots more soon. You can also play the standard Alias to set your difficulty level and play with a random set of words. A separate Alias game mode for kids with pictures alongside words is also available in this version. Alias is an awesome game for both small and large groups. Having a party or a picnic? Don’t know what to do with your family on a rainy day? You could play Alias. It’s great for all ages. All you need is at least four people and the app.&quot;,. Android. Java, RX, Auth, Jetpack, Room" data-platform="android" href="/portfolio/1">
+          <a class="project-card project-card--horizontal" data-platform="android" href="/portfolio/1">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="Alias" loading="lazy" src="/images/al/scr10.webp"/>
@@ -198,7 +200,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">Alias</h3>
+                <h2 class="project-card__name t-headline-small">Alias</h2>
                 <span class="platform-tag platform-tag--android t-label-small">ANDROID</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">
@@ -214,9 +216,9 @@
               <p class="project-card__stores t-label-medium">Google Play</p>
             </div>
           </a>
-          <a class="project-card project-card--horizontal" aria-label="mPet. A mobile app to store and share pets' medical and health data and find useful information about pets. Flutter. BLoC, Google Map, Permission, Notification" data-platform="flutter" href="/portfolio/2">
+          <a class="project-card project-card--horizontal" data-platform="flutter" href="/portfolio/2">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="mPet" loading="lazy" src="/images/mp/scr5.webp"/>
@@ -226,7 +228,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">mPet</h3>
+                <h2 class="project-card__name t-headline-small">mPet</h2>
                 <span class="platform-tag platform-tag--flutter t-label-small">FLUTTER</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">A mobile app to store and share pets' medical and health data and find useful information about pets</p>
@@ -240,9 +242,9 @@
               <p class="project-card__stores t-label-medium">Google Play · App Store</p>
             </div>
           </a>
-          <a class="project-card project-card--horizontal" aria-label="Columbus Coffee Rewards. A loyalty app that allows Columbus Coffee customers to earn points and find nearby locations. Android. Navigator, Google Map, JetPack, Notification, QR, Token system" data-platform="android" href="/portfolio/3">
+          <a class="project-card project-card--horizontal" data-platform="android" href="/portfolio/3">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="Columbus Coffee Rewards" loading="lazy" src="/images/cl/scr1.webp"/>
@@ -252,7 +254,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">Columbus Coffee Rewards</h3>
+                <h2 class="project-card__name t-headline-small">Columbus Coffee Rewards</h2>
                 <span class="platform-tag platform-tag--android t-label-small">ANDROID</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">A loyalty app that allows Columbus Coffee customers to earn points and find nearby locations</p>
@@ -266,9 +268,9 @@
               <p class="project-card__stores t-label-medium">Google Play</p>
             </div>
           </a>
-          <a class="project-card project-card--horizontal" aria-label="Foodie Family. Foodie Family - a convenient service for ordering and delivery of ready meals from restaurants!. Flutter. Dart, Redux, Number authorization, Notification, Locator" data-platform="flutter" href="/portfolio/4">
+          <a class="project-card project-card--horizontal" data-platform="flutter" href="/portfolio/4">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="Foodie Family" loading="lazy" src="/images/ff/scr1.webp"/>
@@ -278,7 +280,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">Foodie Family</h3>
+                <h2 class="project-card__name t-headline-small">Foodie Family</h2>
                 <span class="platform-tag platform-tag--flutter t-label-small">FLUTTER</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">Foodie Family - a convenient service for ordering and delivery of ready meals from restaurants!</p>
@@ -292,9 +294,9 @@
               <p class="project-card__stores t-label-medium">Google Play</p>
             </div>
           </a>
-          <a class="project-card project-card--horizontal" aria-label="Lune. We used the BLoC clean architecture design concept for the user interface (UI). This enabled us to separate layers and not tie components together too much. It also allows us to change the app’s logic with minimal changes to UI components. Modularity offers the benefit of being able to change components without influencing other components and to add dependencies when required.. Flutter. Custom plugin, Payment, Bloc, Modular" data-platform="flutter" href="/portfolio/5">
+          <a class="project-card project-card--horizontal" data-platform="flutter" href="/portfolio/5">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="Lune" loading="lazy" src="/images/ln/scr4.webp"/>
@@ -304,7 +306,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">Lune</h3>
+                <h2 class="project-card__name t-headline-small">Lune</h2>
                 <span class="platform-tag platform-tag--flutter t-label-small">FLUTTER</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">
@@ -319,9 +321,9 @@
               </div>
             </div>
           </a>
-          <a class="project-card project-card--horizontal" aria-label="Arrkas. A mobile app for buying and selling paperless coupons that caters to Saudi retailers and consumers. Android. Dagger, MVP, MAP" data-platform="android" href="/portfolio/6">
+          <a class="project-card project-card--horizontal" data-platform="android" href="/portfolio/6">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="Arrkas" loading="lazy" src="/images/ar/scr1.webp"/>
@@ -331,7 +333,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">Arrkas</h3>
+                <h2 class="project-card__name t-headline-small">Arrkas</h2>
                 <span class="platform-tag platform-tag--android t-label-small">ANDROID</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">A mobile app for buying and selling paperless coupons that caters to Saudi retailers and consumers</p>
@@ -344,9 +346,9 @@
               <p class="project-card__stores t-label-medium">Google Play</p>
             </div>
           </a>
-          <a class="project-card project-card--horizontal" aria-label="Daberli. A delivery app with phone sign-in, Apple Pay, Arabic and English, and the delivery location picked on a map. Flutter. BLoC, Google Map, Dart, Localization, Redux, Apple pay, Payment, Notification, Nested navigation, Shared preferences, get_it, redux_epics, crashlytics, chopper" data-platform="flutter" href="/portfolio/7">
+          <a class="project-card project-card--horizontal" data-platform="flutter" href="/portfolio/7">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="Daberli" loading="lazy" src="/images/db/scr1.webp"/>
@@ -356,7 +358,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">Daberli</h3>
+                <h2 class="project-card__name t-headline-small">Daberli</h2>
                 <span class="platform-tag platform-tag--flutter t-label-small">FLUTTER</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">
@@ -371,9 +373,9 @@
               </div>
             </div>
           </a>
-          <a class="project-card project-card--horizontal" aria-label="NightApp. A heatmap that shows live attendance at bars, nightclubs, restaurants, and karaoke. Android. MVP, Google Map, Google services, Firebase, Custom view, Canvas, Custom markers" data-platform="android" href="/portfolio/8">
+          <a class="project-card project-card--horizontal" data-platform="android" href="/portfolio/8">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="NightApp" loading="lazy" src="/images/ng/scr1.webp"/>
@@ -383,7 +385,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">NightApp</h3>
+                <h2 class="project-card__name t-headline-small">NightApp</h2>
                 <span class="platform-tag platform-tag--android t-label-small">ANDROID</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">A heatmap that shows live attendance at bars, nightclubs, restaurants, and karaoke</p>
@@ -396,9 +398,9 @@
               </div>
             </div>
           </a>
-          <a class="project-card project-card--horizontal" aria-label="Slaywoke. A location-based social network for meeting new people at schools and universities. Flutter. BLoC, Google Map, Redux, Locator, Image, Vide, Recorder, Custom plugin, Optimization" data-platform="flutter" href="/portfolio/9">
+          <a class="project-card project-card--horizontal" data-platform="flutter" href="/portfolio/9">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="Slaywoke" loading="lazy" src="/images/sl/scr2.webp"/>
@@ -408,7 +410,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">Slaywoke</h3>
+                <h2 class="project-card__name t-headline-small">Slaywoke</h2>
                 <span class="platform-tag platform-tag--flutter t-label-small">FLUTTER</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">A location-based social network for meeting new people at schools and universities</p>
@@ -443,10 +445,9 @@
           </div>
           <div class="site-footer__socials">
             <a class="site-footer__social t-label-large" rel="noopener" href="https://t.me/ISerdun" target="_blank">Telegram</a>
-            <a class="site-footer__social t-label-large" rel="noopener" href="https://github.com/SERDUN" target="_blank">Github</a>
-            <a class="site-footer__social t-label-large" rel="noopener" href="https://www.linkedin.com/in/serdun" target="_blank">Linkedin</a>
-            <a class="site-footer__social t-label-large" rel="noopener" href="https://www.instagram.com/i_serdun" target="_blank">Instagram</a>
-            <a class="site-footer__social t-label-large" rel="noopener" href="https://facebook.com/100014314170900" target="_blank">Facebook</a>
+            <a class="site-footer__social t-label-large" rel="noopener" href="https://www.linkedin.com/in/serdun" target="_blank">LinkedIn</a>
+            <a class="site-footer__social t-label-large" rel="noopener" href="https://github.com/SERDUN" target="_blank">GitHub</a>
+            <a class="site-footer__social t-label-large" rel="noopener" href="https://drive.google.com/file/d/1k1ToNQdIbi_jLq9UgeO7i1JdntXrmkbI/view?usp=sharing" target="_blank">CV</a>
           </div>
         </div>
         <div class="site-footer__bottom">
@@ -473,9 +474,9 @@
         <a class="mobile-menu__item t-title-large" href="/useful"><span>Useful</span></a>
       </nav>
       <a class="pill pill--filled t-label-large mobile-menu__cv" rel="noopener" href="https://drive.google.com/file/d/1k1ToNQdIbi_jLq9UgeO7i1JdntXrmkbI/view?usp=sharing" target="_blank">
-        <span>Download CV</span>
+        <span>Open CV</span>
         <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
-          <path d="M11 5v11.17l-4.88-4.88c-.39-.39-1.03-.39-1.42 0a.996.996 0 0 0 0 1.41l6.59 6.59c.39.39 1.02.39 1.41 0l6.59-6.59a.996.996 0 1 0-1.41-1.41L13 16.17V5c0-.55-.45-1-1-1s-1 .45-1 1z"></path>
+          <path d="M7.7 17.7a1 1 0 0 1-1.4-1.4L13.6 9H9a1 1 0 0 1 0-2h7a1 1 0 0 1 1 1v7a1 1 0 1 1-2 0v-4.6l-7.3 7.3z"></path>
         </svg>
       </a>
     </div>

@@ -19,7 +19,7 @@ than usual.
 
 | Path | What it is |
 |---|---|
-| `site/index.html` | home page: intro, experience, skills, projects |
+| `site/index.html` | home page: name and contacts, experience, projects, skills |
 | `site/portfolio/` | the projects list, and one folder per project |
 | `site/contacts/`, `site/useful/` | contacts, command cheat sheet |
 | `site/uk/` | the same pages in Ukrainian |
@@ -49,7 +49,7 @@ than usual.
 - **Images:** WebP in `site/images/<project>/`, at most 300 KB, with a useful `alt`. Images are cached
   for a week and fonts for a year, so give a changed file a new name.
 - **Styles:** use the tokens (`var(--accent)`, `t-*` classes). Both themes must keep working. Mobile
-  first; breakpoints are 451 px and 801 px.
+  first; breakpoints are 451 px and 801 px, plus 601 px and 1001 px on the home page and for the CV button.
 - Do not invent facts about Dmytro's experience, projects or numbers. Ask.
 
 ## Check locally before every pull request
