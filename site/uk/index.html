@@ -7,7 +7,7 @@
     </script>
     <link href="https://fonts.googleapis.com" rel="preconnect"/>
     <link crossorigin href="https://fonts.gstatic.com" rel="preconnect"/>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500&amp;family=Manrope:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400&amp;family=Playfair+Display:wght@400;500&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400&amp;family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet"/>
     <link href="/styles.css" rel="stylesheet"/>
     <script src="/theme.js" defer></script>
     <title>Дмитро Сердун</title>
@@ -26,20 +26,22 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
   </head>
   <body>
+    <a class="skip-link t-label-large" href="#main">До змісту</a>
     <header class="site-header">
       <div class="content-width site-header__row">
         <a class="site-header__wordmark t-title-large" aria-label="Дмитро Сердун, головна сторінка" href="/uk">Дмитро Сердун</a>
         <nav class="site-header__nav" aria-label="Головна навігація">
-          <a class="nav-link nav-link--selected t-title-small" aria-current="page" href="/uk">Резюме</a>
+          <a class="nav-link t-title-small" href="/uk#experience">Досвід</a>
           <a class="nav-link t-title-small" href="/uk/portfolio">Проєкти</a>
+          <a class="nav-link t-title-small" href="/uk#skills">Навички</a>
           <a class="nav-link t-title-small" href="/uk/contacts">Контакти</a>
         </nav>
         <div class="site-header__actions">
           <div class="language-toggle" role="group" aria-label="Мова">
             <a class="language-toggle__pill t-label-small" hreflang="en" lang="en" aria-label="EN, English" href="/">EN</a>
-            <a class="language-toggle__pill language-toggle__pill--selected t-label-small" hreflang="uk" lang="uk" aria-label="UK, Українська" aria-current="true" href="/uk">UK</a>
+            <a class="language-toggle__pill language-toggle__pill--selected t-label-small" hreflang="uk" lang="uk" aria-label="UA, Українська" aria-current="true" href="/uk">UA</a>
           </div>
-          <a class="round-button language-toggle-compact t-label-small" hreflang="en" aria-label="UK, змінити мову на English" href="/">UK</a>
+          <a class="round-button language-toggle-compact t-label-small" hreflang="en" aria-label="EN, змінити мову на English" href="/">EN</a>
           <button class="round-button theme-button" type="button" data-theme-toggle aria-label="Змінити тему" title="Змінити тему">
             <svg class="icon theme-button__icon theme-button__icon--system" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="20px" height="20px">
               <path d="m19 9 1.25-2.75L23 5l-2.75-1.25L19 1l-1.25 2.75L15 5l2.75 1.25L19 9zm-7.5.5L9 4 6.5 9.5 1 12l5.5 2.5L9 20l2.5-5.5L17 12l-5.5-2.5zM19 15l-1.25 2.75L15 19l2.75 1.25L19 23l1.25-2.75L23 19l-2.75-1.25L19 15z"></path>
@@ -51,7 +53,7 @@
               <path d="M12.01 12c0-3.57 2.2-6.62 5.31-7.87.89-.36.75-1.69-.19-1.9-1.1-.24-2.27-.3-3.48-.14-4.51.6-8.12 4.31-8.59 8.83C4.44 16.93 9.13 22 15.01 22c.73 0 1.43-.08 2.12-.23.95-.21 1.1-1.53.2-1.9A8.46 8.46 0 0 1 12.01 12z"></path>
             </svg>
           </button>
-          <a class="pill pill--ink pill--compact t-label-large site-header__cv" rel="noopener" href="https://drive.google.com/file/d/1k1ToNQdIbi_jLq9UgeO7i1JdntXrmkbI/view?usp=sharing" target="_blank"><span>Отримати резюме</span></a>
+          <a class="pill pill--outline pill--compact t-label-large site-header__cv" rel="noopener" href="https://drive.google.com/file/d/1k1ToNQdIbi_jLq9UgeO7i1JdntXrmkbI/view?usp=sharing" target="_blank"><span>Відкрити резюме</span></a>
           <button class="round-button site-header__menu" popovertarget="mobile-menu" aria-label="Відкрити меню" title="Відкрити меню">
             <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="20px" height="20px">
               <path d="M4 18h16c.55 0 1-.45 1-1s-.45-1-1-1H4c-.55 0-1 .45-1 1s.45 1 1 1zm0-5h16c.55 0 1-.45 1-1s-.45-1-1-1H4c-.55 0-1 .45-1 1s.45 1 1 1zM3 7c0 .55.45 1 1 1h16c.55 0 1-.45 1-1s-.45-1-1-1H4c-.55 0-1 .45-1 1z"></path>
@@ -60,23 +62,22 @@
         </div>
       </div>
     </header>
-    <main class="site-main">
+    <main class="site-main" id="main">
       <div class="home">
         <section class="content-width hero">
           <div class="hero__copy">
             <span class="eyebrow t-label-small">Senior Mobile Developer · Одеса, Україна</span>
-            <h1 class="hero__headline t-display-small t-tablet-display-large">Застосунки на Flutter і Android — <em class="hero__accent">аж до рівня операційної системи</em>.</h1>
-            <p class="hero__intro t-body-large">
-              Мобільний розробник з 9 роками в продакшн-застосунках: нативний Android з 2017, Flutter з 2019 і знову нативний Kotlin з 2024 як автор плагіна для дзвінків. З 2022 року я основний розробник white-label VoIP-софтфона для iOS, Android і Web.<br/><br/>Працюю на межі між застосунком і операційною системою: фонові й foreground-сервіси, життєвий цикл процесу, телефонія, маршрутизація звуку, пробудження пушем. Також роблю бекенд, інструменти збірки й CI/CD навколо застосунків, які випускаю.
-            </p>
+            <h1 class="hero__name">Дмитро Сердун</h1>
+            <p class="hero__lead">Застосунки на Flutter і Android, <em class="hero__accent">аж до рівня операційної системи.</em></p>
+            <p class="hero__intro t-body-large">Мобільний розробник з 9 роками в продакшн-застосунках. З 2022 року основний розробник white-label VoIP-софтфона для iOS, Android і Web.</p>
             <div class="hero__actions">
-              <a class="pill pill--filled t-label-large" rel="noopener" href="https://drive.google.com/file/d/1k1ToNQdIbi_jLq9UgeO7i1JdntXrmkbI/view?usp=sharing" target="_blank">
-                <span>Отримати резюме</span>
+              <a class="pill pill--filled t-label-large" rel="noopener" target="_blank" href="https://drive.google.com/file/d/1k1ToNQdIbi_jLq9UgeO7i1JdntXrmkbI/view?usp=sharing">
+                <span>Відкрити резюме</span>
                 <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
-                  <path d="M11 5v11.17l-4.88-4.88c-.39-.39-1.03-.39-1.42 0a.996.996 0 0 0 0 1.41l6.59 6.59c.39.39 1.02.39 1.41 0l6.59-6.59a.996.996 0 1 0-1.41-1.41L13 16.17V5c0-.55-.45-1-1-1s-1 .45-1 1z"></path>
+                  <path d="M7.7 17.7a1 1 0 0 1-1.4-1.4L13.6 9H9a1 1 0 0 1 0-2h7a1 1 0 0 1 1 1v7a1 1 0 1 1-2 0v-4.6l-7.3 7.3z"></path>
                 </svg>
               </a>
-              <a class="pill pill--outline t-label-large" href="/uk/portfolio">
+              <a class="pill pill--outline t-label-large" href="#projects">
                 <span>Переглянути проєкти</span>
                 <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
                   <path d="M5 13h11.17l-4.88 4.88c-.39.39-.39 1.03 0 1.42.39.39 1.02.39 1.41 0l6.59-6.59a.996.996 0 0 0 0-1.41l-6.58-6.6a.996.996 0 1 0-1.41 1.41L16.17 11H5c-.55 0-1 .45-1 1s.45 1 1 1z"></path>
@@ -84,112 +85,261 @@
               </a>
             </div>
           </div>
-          <div class="hero__portrait">
-            <div class="portrait">
-              <div class="portrait__frame">
-                <img alt="Дмитро Сердун" src="/images/data/avatar.webp"/>
+          <div class="hero__aside">
+            <div class="portrait"><img alt="Дмитро Сердун" width="490" height="347" src="/images/data/avatar.webp"/></div>
+            <dl class="contact-list card">
+              <div class="contact-list__row">
+                <dt class="t-body-medium">Email</dt>
+                <dd><a class="contact-list__link" href="mailto:fireserdun@gmail.com"><span>fireserdun@gmail.com</span><svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="16px" height="16px">  <path d="M7.7 17.7a1 1 0 0 1-1.4-1.4L13.6 9H9a1 1 0 0 1 0-2h7a1 1 0 0 1 1 1v7a1 1 0 1 1-2 0v-4.6l-7.3 7.3z"></path></svg></a></dd>
               </div>
-            </div>
-            <div class="hero__stats">
-              <div class="stat-tile">
-                <span class="stat-tile__value t-headline-large">9+</span>
-                <span class="t-label-small">років у мобільній розробці</span>
+              <div class="contact-list__row">
+                <dt class="t-body-medium">Telegram</dt>
+                <dd><a class="contact-list__link" rel="noopener" target="_blank" href="https://t.me/ISerdun"><span>t.me/ISerdun</span><svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="16px" height="16px">  <path d="M7.7 17.7a1 1 0 0 1-1.4-1.4L13.6 9H9a1 1 0 0 1 0-2h7a1 1 0 0 1 1 1v7a1 1 0 1 1-2 0v-4.6l-7.3 7.3z"></path></svg></a></dd>
               </div>
-              <div class="stat-tile"><span class="stat-tile__value t-headline-large">13</span><span class="t-label-small">проєктів</span></div>
-              <div class="stat-tile"><span class="stat-tile__value t-headline-large">2</span><span class="t-label-small">платформи</span></div>
-            </div>
+              <div class="contact-list__row">
+                <dt class="t-body-medium">LinkedIn</dt>
+                <dd><a class="contact-list__link" rel="noopener" target="_blank" href="https://www.linkedin.com/in/serdun"><span>linkedin.com/in/serdun</span><svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="16px" height="16px">  <path d="M7.7 17.7a1 1 0 0 1-1.4-1.4L13.6 9H9a1 1 0 0 1 0-2h7a1 1 0 0 1 1 1v7a1 1 0 1 1-2 0v-4.6l-7.3 7.3z"></path></svg></a></dd>
+              </div>
+              <div class="contact-list__row">
+                <dt class="t-body-medium">GitHub</dt>
+                <dd><a class="contact-list__link" rel="noopener" target="_blank" href="https://github.com/SERDUN"><span>github.com/SERDUN</span><svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="16px" height="16px">  <path d="M7.7 17.7a1 1 0 0 1-1.4-1.4L13.6 9H9a1 1 0 0 1 0-2h7a1 1 0 0 1 1 1v7a1 1 0 1 1-2 0v-4.6l-7.3 7.3z"></path></svg></a></dd>
+              </div>
+            </dl>
           </div>
         </section>
-        <section class="content-width home-section">
+        <section class="content-width home-section" id="experience">
           <div class="section-header">
             <div class="section-header__heading">
               <span class="eyebrow t-label-small">Досвід</span>
-              <h2 class="section-header__title t-headline-medium t-tablet-display-small">Де я працював</h2>
+              <h2 class="section-header__title t-headline-large">Де я працював</h2>
             </div>
-            <p class="section-header__description t-body-medium">
-              Дев'ять років продакшн-застосунків: спершу нативний Android, з 2019 Flutter, а тепер знову Kotlin усередині плагіна дзвінків.
-            </p>
           </div>
           <div class="experience">
             <article class="experience-row">
-              <span class="experience-row__period t-label-medium">січ 2026 – досі</span>
               <div class="experience-row__body">
                 <h3 class="t-headline-small">PortaOne</h3>
                 <p class="experience-row__role t-body-medium">Software Engineer · повна зайнятість</p>
-                <p class="experience-row__summary t-body-medium">
-                  Той самий софтфон, тепер під назвою PortaPhone, перейшов до PortaOne разом із плагіном дзвінків та інструментами збірки. Робота триває в тій самій кодовій базі.
-                </p>
+                <p class="experience-row__summary t-body-medium">Той самий софтфон, тепер під назвою PortaPhone, перейшов до PortaOne разом із плагіном дзвінків та інструментами збірки.</p>
               </div>
+              <span class="experience-row__period t-label-large">січ 2026 – досі</span>
             </article>
             <article class="experience-row">
-              <span class="experience-row__period t-label-medium">лип 2022 – досі</span>
               <div class="experience-row__body">
                 <h3 class="t-headline-small">WebTrit</h3>
                 <p class="experience-row__role t-body-medium">Senior Flutter Developer · повна зайнятість, віддалено</p>
-                <p class="experience-row__summary t-body-medium">
-                  White-label софтфон на Flutter для iOS, Android і Web. Публічні збірки: WebTrit і PortaPhone 2 у Google Play та App Store.
-                </p>
+                <p class="experience-row__summary t-body-medium">White-label софтфон на Flutter для iOS, Android і Web.</p>
                 <ul class="experience-row__highlights">
-                  <li class="t-body-medium">
-                    <span>Основний розробник з першого дня проєкту, близько 2,5 тис. комітів: дзвінки через WebRTC (Janus), SIP-присутність, чат і SMS, голосова пошта, синхронізація контактів, історія дзвінків, теми з remote config.</span>
-                  </li>
-                  <li class="t-body-medium">
-                    <span>Автор Android-частини webtrit_callkeep (Kotlin, близько 500 комітів): Telecom ConnectionService в окремому процесі з foreground-сервісами, тож дзвінок переживає згортання застосунку й загибель процесу.</span>
-                  </li>
-                  <li class="t-body-medium">
-                    <span>Підтримував форки flutter-webrtc і janus-gateway: ICE через VPN, падіння камери при паралельних відеодзвінках, стабільність SDP-переузгодження й ICE restart.</span>
-                  </li>
-                  <li class="t-body-medium">
-                    <span>CI/CD на GitHub Actions: налаштувати бренд, зібрати, підписати й опублікувати в Google Play та TestFlight.</span>
-                  </li>
-                  <li class="t-body-medium">
-                    <span>Наскрізні тести Patrol на реальних пристроях; веб-конфігуратор на Flutter Web з бекендом на NestJS у Cloud Run і PostgreSQL.</span>
-                  </li>
+                  <li class="t-body-medium"><span>Основний розробник з першого дня, близько 2,5 тис. комітів: дзвінки через WebRTC, SIP-присутність, чат і SMS, голосова пошта, теми з remote config.</span></li>
+                  <li class="t-body-medium"><span>Автор Android-частини webtrit_callkeep на Kotlin: дзвінок переживає згортання застосунку й загибель процесу.</span></li>
+                  <li class="t-body-medium"><span>CI/CD на GitHub Actions: налаштувати бренд, зібрати, підписати й опублікувати в Google Play та TestFlight.</span></li>
+                  <li class="t-body-medium"><span>Наскрізні тести Patrol на реальних пристроях, веб-конфігуратор на Flutter Web з бекендом на NestJS.</span></li>
                 </ul>
               </div>
+              <span class="experience-row__period t-label-large">лип 2022 – досі</span>
             </article>
             <article class="experience-row">
-              <span class="experience-row__period t-label-medium">жов 2017 – жов 2022</span>
               <div class="experience-row__body">
-                <h3 class="t-headline-small">SteelKiwi Development (тепер GlobalDev)</h3>
-                <p class="experience-row__role t-body-medium">Android-розробник, згодом Flutter-розробник · повна зайнятість, офіс в Одесі</p>
-                <p class="experience-row__summary t-body-medium">
-                  Нативні Android- і Flutter-застосунки для клієнтів аутсорсу, переважно стартапів, що будували MVP. Оцінка, архітектура, код-рев'ю, релізи.
-                </p>
+                <h3 class="t-headline-small">SteelKiwi (тепер GlobalDev)</h3>
+                <p class="experience-row__role t-body-medium">Android-розробник, згодом Flutter-розробник · повна зайнятість, Одеса</p>
+                <p class="experience-row__summary t-body-medium">Застосунки для клієнтів аутсорсу, переважно стартапів, що будували MVP. Оцінка, архітектура, код-рев’ю, релізи.</p>
                 <ul class="experience-row__highlights">
-                  <li class="t-body-medium"><span>Нативний Android (Java, Kotlin): Alias, Columbus Coffee Rewards, Arrkas, NightApp.</span></li>
-                  <li class="t-body-medium">
-                    <span>Flutter: mPet, Slaywoke, Daberli, застосунок-компаньйон для BLE-пристрою, що вимірює силу вдиху, та інші MVP.</span>
-                  </li>
+                  <li class="t-body-medium"><span>Нативний Android: Alias, Columbus Coffee Rewards, Arrkas, NightApp.</span></li>
+                  <li class="t-body-medium"><span>Flutter: mPet, Slaywoke, Daberli, застосунок для BLE-пристрою та інші MVP.</span></li>
                 </ul>
               </div>
+              <span class="experience-row__period t-label-large">жов 2017 – жов 2022</span>
             </article>
             <article class="experience-row">
-              <span class="experience-row__period t-label-medium">2020 – 2022</span>
               <div class="experience-row__body">
                 <h3 class="t-headline-small">Фриланс</h3>
                 <p class="experience-row__role t-body-medium">Flutter-розробник · віддалено</p>
-                <p class="experience-row__summary t-body-medium">
-                  Foodie Family: замовлення й доставка їжі, окремі застосунки для клієнта й кур'єра з геолокацією, опубліковано в Google Play.
-                </p>
+                <p class="experience-row__summary t-body-medium">Foodie Family: замовлення й доставка їжі, окремі застосунки для клієнта й кур’єра з геолокацією.</p>
               </div>
+              <span class="experience-row__period t-label-large">2020 – 2022</span>
             </article>
           </div>
         </section>
-        <section class="content-width home-section">
+        <section class="content-width home-section" id="projects">
+          <div class="section-header">
+            <div class="section-header__heading">
+              <span class="eyebrow t-label-small">Проєкти</span>
+              <h2 class="section-header__title t-headline-large">Вибрані роботи</h2>
+            </div>
+            <a class="pill pill--ghost t-label-large" href="/uk/portfolio">
+              <span>Усі 13 проєктів</span>
+              <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                <path d="M5 13h11.17l-4.88 4.88c-.39.39-.39 1.03 0 1.42.39.39 1.02.39 1.41 0l6.59-6.59a.996.996 0 0 0 0-1.41l-6.58-6.6a.996.996 0 1 0-1.41 1.41L16.17 11H5c-.55 0-1 .45-1 1s.45 1 1 1z"></path>
+              </svg>
+            </a>
+          </div>
+          <div class="work-grid">
+            <article class="project-card work-card">
+              <div class="phone-frame phone-frame--card">
+                <div class="phone-frame__phone">
+                  <div class="phone-frame__screen">
+                    <img alt="" loading="lazy" src="/images/porta_phone/scr2.webp"/>
+                  </div>
+                </div>
+              </div>
+              <div class="work-card__text">
+                <h3 class="t-title-large">PortaPhone</h3>
+                <p class="work-card__summary t-body-medium">VoIP-софтфон, який оператори брендують і випускають як власний застосунок.</p>
+                <p class="work-card__role t-label-large">Основний розробник, з 2022</p>
+                <p class="t-body-small">Flutter, Kotlin, WebRTC, SIP</p>
+                <a class="work-card__link t-label-large" aria-label="Детальніше про проєкт: PortaPhone" href="/uk/portfolio/10">
+                  <span>Детальніше про проєкт</span>
+                  <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                    <path d="M5 13h11.17l-4.88 4.88c-.39.39-.39 1.03 0 1.42.39.39 1.02.39 1.41 0l6.59-6.59a.996.996 0 0 0 0-1.41l-6.58-6.6a.996.996 0 1 0-1.41 1.41L16.17 11H5c-.55 0-1 .45-1 1s.45 1 1 1z"></path>
+                  </svg>
+                </a>
+              </div>
+            </article>
+            <article class="project-card work-card">
+              <div class="phone-frame phone-frame--card">
+                <div class="phone-frame__phone">
+                  <div class="phone-frame__screen">
+                    <img alt="" loading="lazy" src="/images/callkeep/scr1.webp"/>
+                  </div>
+                </div>
+              </div>
+              <div class="work-card__text">
+                <h3 class="t-title-large">webtrit_callkeep</h3>
+                <p class="work-card__summary t-body-medium">Плагін, що передає дзвінки в Android Telecom та iOS CallKit. Відкритий код.</p>
+                <p class="work-card__role t-label-large">Автор Android-частини</p>
+                <p class="t-body-small">Kotlin, Telecom, CallKit</p>
+                <a class="work-card__link t-label-large" aria-label="Детальніше про проєкт: webtrit_callkeep" href="/uk/portfolio/11">
+                  <span>Детальніше про проєкт</span>
+                  <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                    <path d="M5 13h11.17l-4.88 4.88c-.39.39-.39 1.03 0 1.42.39.39 1.02.39 1.41 0l6.59-6.59a.996.996 0 0 0 0-1.41l-6.58-6.6a.996.996 0 1 0-1.41 1.41L16.17 11H5c-.55 0-1 .45-1 1s.45 1 1 1z"></path>
+                  </svg>
+                </a>
+              </div>
+            </article>
+            <article class="project-card work-card">
+              <div class="phone-frame phone-frame--card">
+                <div class="phone-frame__phone">
+                  <div class="phone-frame__screen">
+                    <img alt="" loading="lazy" src="/images/alias_ai/scr1.webp"/>
+                  </div>
+                </div>
+              </div>
+              <div class="work-card__text">
+                <h3 class="t-title-large">Alias AI</h3>
+                <p class="work-card__summary t-body-medium">Гра в слова 23 мовами, офлайн або в онлайн-кімнатах з голосовим чатом.</p>
+                <p class="work-card__role t-label-large">Власний продукт, 2024–2026</p>
+                <p class="t-body-small">Flutter, WebSocket</p>
+                <a class="work-card__link t-label-large" aria-label="Детальніше про проєкт: Alias AI" href="/uk/portfolio/12">
+                  <span>Детальніше про проєкт</span>
+                  <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                    <path d="M5 13h11.17l-4.88 4.88c-.39.39-.39 1.03 0 1.42.39.39 1.02.39 1.41 0l6.59-6.59a.996.996 0 0 0 0-1.41l-6.58-6.6a.996.996 0 1 0-1.41 1.41L16.17 11H5c-.55 0-1 .45-1 1s.45 1 1 1z"></path>
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+          <h3 class="app-list__title t-headline-small">Інші застосунки</h3>
+          <ul class="app-list card">
+            <li>
+              <a class="app-row" href="/uk/portfolio/9">
+                <span class="app-row__name">Slaywoke</span>
+                <span class="app-row__summary">Локаційна соцмережа для університетів</span>
+                <span class="app-row__platform">Flutter</span>
+                <span class="app-row__company">SteelKiwi</span>
+                <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                  <path d="M5 13h11.17l-4.88 4.88c-.39.39-.39 1.03 0 1.42.39.39 1.02.39 1.41 0l6.59-6.59a.996.996 0 0 0 0-1.41l-6.58-6.6a.996.996 0 1 0-1.41 1.41L16.17 11H5c-.55 0-1 .45-1 1s.45 1 1 1z"></path>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a class="app-row" href="/uk/portfolio/2">
+                <span class="app-row__name">mPet</span>
+                <span class="app-row__summary">Медичні дані домашніх тварин</span>
+                <span class="app-row__platform">Flutter</span>
+                <span class="app-row__company">SteelKiwi</span>
+                <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                  <path d="M5 13h11.17l-4.88 4.88c-.39.39-.39 1.03 0 1.42.39.39 1.02.39 1.41 0l6.59-6.59a.996.996 0 0 0 0-1.41l-6.58-6.6a.996.996 0 1 0-1.41 1.41L16.17 11H5c-.55 0-1 .45-1 1s.45 1 1 1z"></path>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a class="app-row" href="/uk/portfolio/7">
+                <span class="app-row__name">Daberli</span>
+                <span class="app-row__summary">Доставка, Apple Pay, арабська й англійська</span>
+                <span class="app-row__platform">Flutter</span>
+                <span class="app-row__company">SteelKiwi</span>
+                <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                  <path d="M5 13h11.17l-4.88 4.88c-.39.39-.39 1.03 0 1.42.39.39 1.02.39 1.41 0l6.59-6.59a.996.996 0 0 0 0-1.41l-6.58-6.6a.996.996 0 1 0-1.41 1.41L16.17 11H5c-.55 0-1 .45-1 1s.45 1 1 1z"></path>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a class="app-row" href="/uk/portfolio/4">
+                <span class="app-row__name">Foodie Family</span>
+                <span class="app-row__summary">Замовлення й доставка їжі</span>
+                <span class="app-row__platform">Flutter</span>
+                <span class="app-row__company">Фриланс</span>
+                <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                  <path d="M5 13h11.17l-4.88 4.88c-.39.39-.39 1.03 0 1.42.39.39 1.02.39 1.41 0l6.59-6.59a.996.996 0 0 0 0-1.41l-6.58-6.6a.996.996 0 1 0-1.41 1.41L16.17 11H5c-.55 0-1 .45-1 1s.45 1 1 1z"></path>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a class="app-row" href="/uk/portfolio/3">
+                <span class="app-row__name">Columbus Coffee Rewards</span>
+                <span class="app-row__summary">Програма лояльності кав’ярень</span>
+                <span class="app-row__platform">Android</span>
+                <span class="app-row__company">SteelKiwi</span>
+                <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                  <path d="M5 13h11.17l-4.88 4.88c-.39.39-.39 1.03 0 1.42.39.39 1.02.39 1.41 0l6.59-6.59a.996.996 0 0 0 0-1.41l-6.58-6.6a.996.996 0 1 0-1.41 1.41L16.17 11H5c-.55 0-1 .45-1 1s.45 1 1 1z"></path>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a class="app-row" href="/uk/portfolio/8">
+                <span class="app-row__name">NightApp</span>
+                <span class="app-row__summary">Теплова карта відвідуваності закладів</span>
+                <span class="app-row__platform">Android</span>
+                <span class="app-row__company">SteelKiwi</span>
+                <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                  <path d="M5 13h11.17l-4.88 4.88c-.39.39-.39 1.03 0 1.42.39.39 1.02.39 1.41 0l6.59-6.59a.996.996 0 0 0 0-1.41l-6.58-6.6a.996.996 0 1 0-1.41 1.41L16.17 11H5c-.55 0-1 .45-1 1s.45 1 1 1z"></path>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a class="app-row" href="/uk/portfolio/6">
+                <span class="app-row__name">Arrkas</span>
+                <span class="app-row__summary">Купони для ринку Саудівської Аравії</span>
+                <span class="app-row__platform">Android</span>
+                <span class="app-row__company">SteelKiwi</span>
+                <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                  <path d="M5 13h11.17l-4.88 4.88c-.39.39-.39 1.03 0 1.42.39.39 1.02.39 1.41 0l6.59-6.59a.996.996 0 0 0 0-1.41l-6.58-6.6a.996.996 0 1 0-1.41 1.41L16.17 11H5c-.55 0-1 .45-1 1s.45 1 1 1z"></path>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a class="app-row" href="/uk/portfolio/1">
+                <span class="app-row__name">Alias</span>
+                <span class="app-row__summary">Настільна гра в слова</span>
+                <span class="app-row__platform">Android</span>
+                <span class="app-row__company">SteelKiwi</span>
+                <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                  <path d="M5 13h11.17l-4.88 4.88c-.39.39-.39 1.03 0 1.42.39.39 1.02.39 1.41 0l6.59-6.59a.996.996 0 0 0 0-1.41l-6.58-6.6a.996.996 0 1 0-1.41 1.41L16.17 11H5c-.55 0-1 .45-1 1s.45 1 1 1z"></path>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </section>
+        <section class="content-width home-section" id="skills">
           <div class="section-header">
             <div class="section-header__heading">
               <span class="eyebrow t-label-small">Навички</span>
-              <h2 class="section-header__title t-headline-medium t-tablet-display-small">З чим я працюю</h2>
+              <h2 class="section-header__title t-headline-large">З чим я працюю</h2>
             </div>
-            <p class="section-header__description t-body-medium">
-              Згруповано як у резюме: спершу мобільний стек, далі архітектура, медіа в реальному часі, доставка й бекенд навколо застосунків.
-            </p>
           </div>
           <div class="home-section__body">
-            <div class="responsive-grid">
-              <div class="card skill-group">
-                <div class="skill-group__title"><h3 class="t-headline-small">Мобільна розробка</h3><span class="t-label-small">13</span></div>
+            <div class="details card">
+              <div class="details__row">
+                <h3 class="t-title-large">Мобільна розробка</h3>
                 <div class="chip-wrap">
                   <span class="tag-chip t-label-medium">Flutter</span>
                   <span class="tag-chip t-label-medium">Dart</span>
@@ -206,8 +356,8 @@
                   <span class="tag-chip t-label-medium">PushKit</span>
                 </div>
               </div>
-              <div class="card skill-group">
-                <div class="skill-group__title"><h3 class="t-headline-small">Архітектура і стан</h3><span class="t-label-small">10</span></div>
+              <div class="details__row">
+                <h3 class="t-title-large">Архітектура і стан</h3>
                 <div class="chip-wrap">
                   <span class="tag-chip t-label-medium">Clean Architecture</span>
                   <span class="tag-chip t-label-medium">BLoC</span>
@@ -221,8 +371,8 @@
                   <span class="tag-chip t-label-medium">Melos</span>
                 </div>
               </div>
-              <div class="card skill-group">
-                <div class="skill-group__title"><h3 class="t-headline-small">Реальний час</h3><span class="t-label-small">7</span></div>
+              <div class="details__row">
+                <h3 class="t-title-large">Реальний час</h3>
                 <div class="chip-wrap">
                   <span class="tag-chip t-label-medium">WebRTC</span>
                   <span class="tag-chip t-label-medium">SIP</span>
@@ -233,8 +383,8 @@
                   <span class="tag-chip t-label-medium">BLE</span>
                 </div>
               </div>
-              <div class="card skill-group">
-                <div class="skill-group__title"><h3 class="t-headline-small">Тестування й доставка</h3><span class="t-label-small">5</span></div>
+              <div class="details__row">
+                <h3 class="t-title-large">Тестування й доставка</h3>
                 <div class="chip-wrap">
                   <span class="tag-chip t-label-medium">Patrol</span>
                   <span class="tag-chip t-label-medium">GitHub Actions</span>
@@ -243,8 +393,8 @@
                   <span class="tag-chip t-label-medium">Підписання збірок</span>
                 </div>
               </div>
-              <div class="card skill-group">
-                <div class="skill-group__title"><h3 class="t-headline-small">Бекенд</h3><span class="t-label-small">7</span></div>
+              <div class="details__row">
+                <h3 class="t-title-large">Бекенд</h3>
                 <div class="chip-wrap">
                   <span class="tag-chip t-label-medium">Node.js</span>
                   <span class="tag-chip t-label-medium">NestJS</span>
@@ -255,83 +405,6 @@
                   <span class="tag-chip t-label-medium">Docker</span>
                 </div>
               </div>
-            </div>
-          </div>
-        </section>
-        <section class="content-width home-section home-section--last">
-          <div class="section-header">
-            <div class="section-header__heading">
-              <span class="eyebrow t-label-small">Вибрані роботи</span>
-              <h2 class="section-header__title t-headline-medium t-tablet-display-small">Три проєкти для початку</h2>
-            </div>
-            <a class="pill pill--ghost t-label-large" href="/uk/portfolio">
-              <span>Усі проєкти: 13</span>
-              <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
-                <path d="M5 13h11.17l-4.88 4.88c-.39.39-.39 1.03 0 1.42.39.39 1.02.39 1.41 0l6.59-6.59a.996.996 0 0 0 0-1.41l-6.58-6.6a.996.996 0 1 0-1.41 1.41L16.17 11H5c-.55 0-1 .45-1 1s.45 1 1 1z"></path>
-              </svg>
-            </a>
-          </div>
-          <div class="home-section__body">
-            <div class="responsive-grid">
-              <a class="project-card" aria-label="PortaPhone (WebTrit). White-label VoIP-софтфон для iOS, Android і Web: дзвінки через WebRTC, чат, голосова пошта й присутність. Flutter. Kotlin, WebRTC, SIP, Janus, BLoC, Drift, auto_route, Patrol, GitHub Actions" href="/uk/portfolio/10">
-                <div class="phone-frame phone-frame--card">
-                  <div class="phone-frame__phone">
-                    <div class="phone-frame__screen">
-                      <img alt="PortaPhone (WebTrit)" loading="lazy" src="/images/porta_phone/scr1.webp"/>
-                    </div>
-                  </div>
-                </div>
-                <div class="project-card__title">
-                  <h3 class="project-card__name t-headline-small">PortaPhone (WebTrit)</h3>
-                  <span class="platform-tag platform-tag--flutter t-label-small">FLUTTER</span>
-                </div>
-                <p class="project-card__summary t-body-small">
-                  White-label VoIP-софтфон для iOS, Android і Web: дзвінки через WebRTC, чат, голосова пошта й присутність
-                </p>
-                <div class="project-card__tags">
-                  <span class="tag-chip tag-chip--outlined tag-chip--small t-label-small">Kotlin</span>
-                  <span class="tag-chip tag-chip--outlined tag-chip--small t-label-small">WebRTC</span>
-                  <span class="tag-chip tag-chip--outlined tag-chip--small t-label-small">SIP</span>
-                </div>
-              </a>
-              <a class="project-card" aria-label="Alias AI. Гра в слова для компанії 23 мовами, офлайн або в онлайн-кімнатах з голосовим чатом. Flutter. WebSocket, Голосовий чат, Локалізація" href="/uk/portfolio/12">
-                <div class="phone-frame phone-frame--card">
-                  <div class="phone-frame__phone">
-                    <div class="phone-frame__screen">
-                      <img alt="Alias AI" loading="lazy" src="/images/alias_ai/scr1.webp"/>
-                    </div>
-                  </div>
-                </div>
-                <div class="project-card__title">
-                  <h3 class="project-card__name t-headline-small">Alias AI</h3>
-                  <span class="platform-tag platform-tag--flutter t-label-small">FLUTTER</span>
-                </div>
-                <p class="project-card__summary t-body-small">Гра в слова для компанії 23 мовами, офлайн або в онлайн-кімнатах з голосовим чатом</p>
-                <div class="project-card__tags">
-                  <span class="tag-chip tag-chip--outlined tag-chip--small t-label-small">WebSocket</span>
-                  <span class="tag-chip tag-chip--outlined tag-chip--small t-label-small">Голосовий чат</span>
-                  <span class="tag-chip tag-chip--outlined tag-chip--small t-label-small">Локалізація</span>
-                </div>
-              </a>
-              <a class="project-card" aria-label="Slaywoke. Локаційна соціальна мережа для знайомства з новими людьми в школах та університетах. Flutter. BLoC, Google Map, Redux, Локатор, Зображення, Відео, Запис, Спеціальний плагін, Оптимізація" href="/uk/portfolio/9">
-                <div class="phone-frame phone-frame--card">
-                  <div class="phone-frame__phone">
-                    <div class="phone-frame__screen">
-                      <img alt="Slaywoke" loading="lazy" src="/images/sl/scr2.webp"/>
-                    </div>
-                  </div>
-                </div>
-                <div class="project-card__title">
-                  <h3 class="project-card__name t-headline-small">Slaywoke</h3>
-                  <span class="platform-tag platform-tag--flutter t-label-small">FLUTTER</span>
-                </div>
-                <p class="project-card__summary t-body-small">Локаційна соціальна мережа для знайомства з новими людьми в школах та університетах</p>
-                <div class="project-card__tags">
-                  <span class="tag-chip tag-chip--outlined tag-chip--small t-label-small">BLoC</span>
-                  <span class="tag-chip tag-chip--outlined tag-chip--small t-label-small">Google Map</span>
-                  <span class="tag-chip tag-chip--outlined tag-chip--small t-label-small">Redux</span>
-                </div>
-              </a>
             </div>
           </div>
         </section>
@@ -347,10 +420,9 @@
           </div>
           <div class="site-footer__socials">
             <a class="site-footer__social t-label-large" rel="noopener" href="https://t.me/ISerdun" target="_blank">Telegram</a>
-            <a class="site-footer__social t-label-large" rel="noopener" href="https://github.com/SERDUN" target="_blank">Github</a>
-            <a class="site-footer__social t-label-large" rel="noopener" href="https://www.linkedin.com/in/serdun" target="_blank">Linkedin</a>
-            <a class="site-footer__social t-label-large" rel="noopener" href="https://www.instagram.com/i_serdun" target="_blank">Instagram</a>
-            <a class="site-footer__social t-label-large" rel="noopener" href="https://facebook.com/100014314170900" target="_blank">Facebook</a>
+            <a class="site-footer__social t-label-large" rel="noopener" href="https://www.linkedin.com/in/serdun" target="_blank">LinkedIn</a>
+            <a class="site-footer__social t-label-large" rel="noopener" href="https://github.com/SERDUN" target="_blank">GitHub</a>
+            <a class="site-footer__social t-label-large" rel="noopener" href="https://drive.google.com/file/d/1k1ToNQdIbi_jLq9UgeO7i1JdntXrmkbI/view?usp=sharing" target="_blank">Резюме</a>
           </div>
         </div>
         <div class="site-footer__bottom">
@@ -367,7 +439,7 @@
       <div class="mobile-menu__handle" aria-hidden="true"></div>
       <nav>
         <a class="mobile-menu__item mobile-menu__item--selected t-title-large" aria-current="page" href="/uk">
-          <span>Резюме</span>
+          <span>Головна</span>
           <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="24px" height="24px">
             <path d="M9 16.17 5.53 12.7a.996.996 0 1 0-1.41 1.41l4.18 4.18c.39.39 1.02.39 1.41 0L20.29 7.71a.996.996 0 1 0-1.41-1.41L9 16.17z"></path>
           </svg>
@@ -377,9 +449,9 @@
         <a class="mobile-menu__item t-title-large" href="/uk/useful"><span>Корисне</span></a>
       </nav>
       <a class="pill pill--filled t-label-large mobile-menu__cv" rel="noopener" href="https://drive.google.com/file/d/1k1ToNQdIbi_jLq9UgeO7i1JdntXrmkbI/view?usp=sharing" target="_blank">
-        <span>Отримати резюме</span>
+        <span>Відкрити резюме</span>
         <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
-          <path d="M11 5v11.17l-4.88-4.88c-.39-.39-1.03-.39-1.42 0a.996.996 0 0 0 0 1.41l6.59 6.59c.39.39 1.02.39 1.41 0l6.59-6.59a.996.996 0 1 0-1.41-1.41L13 16.17V5c0-.55-.45-1-1-1s-1 .45-1 1z"></path>
+          <path d="M7.7 17.7a1 1 0 0 1-1.4-1.4L13.6 9H9a1 1 0 0 1 0-2h7a1 1 0 0 1 1 1v7a1 1 0 1 1-2 0v-4.6l-7.3 7.3z"></path>
         </svg>
       </a>
     </div>

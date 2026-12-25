@@ -7,7 +7,7 @@
     </script>
     <link href="https://fonts.googleapis.com" rel="preconnect"/>
     <link crossorigin href="https://fonts.gstatic.com" rel="preconnect"/>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500&amp;family=Manrope:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400&amp;family=Playfair+Display:wght@400;500&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400&amp;family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet"/>
     <link href="/styles.css" rel="stylesheet"/>
     <script src="/theme.js" defer></script>
     <title>Проєкти · Дмитро Сердун</title>
@@ -26,20 +26,22 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
   </head>
   <body>
+    <a class="skip-link t-label-large" href="#main">До змісту</a>
     <header class="site-header">
       <div class="content-width site-header__row">
         <a class="site-header__wordmark t-title-large" aria-label="Дмитро Сердун, головна сторінка" href="/uk">Дмитро Сердун</a>
         <nav class="site-header__nav" aria-label="Головна навігація">
-          <a class="nav-link t-title-small" href="/uk">Резюме</a>
+          <a class="nav-link t-title-small" href="/uk#experience">Досвід</a>
           <a class="nav-link nav-link--selected t-title-small" aria-current="page" href="/uk/portfolio">Проєкти</a>
+          <a class="nav-link t-title-small" href="/uk#skills">Навички</a>
           <a class="nav-link t-title-small" href="/uk/contacts">Контакти</a>
         </nav>
         <div class="site-header__actions">
           <div class="language-toggle" role="group" aria-label="Мова">
             <a class="language-toggle__pill t-label-small" hreflang="en" lang="en" aria-label="EN, English" href="/portfolio">EN</a>
-            <a class="language-toggle__pill language-toggle__pill--selected t-label-small" hreflang="uk" lang="uk" aria-label="UK, Українська" aria-current="true" href="/uk/portfolio">UK</a>
+            <a class="language-toggle__pill language-toggle__pill--selected t-label-small" hreflang="uk" lang="uk" aria-label="UA, Українська" aria-current="true" href="/uk/portfolio">UA</a>
           </div>
-          <a class="round-button language-toggle-compact t-label-small" hreflang="en" aria-label="UK, змінити мову на English" href="/portfolio">UK</a>
+          <a class="round-button language-toggle-compact t-label-small" hreflang="en" aria-label="EN, змінити мову на English" href="/portfolio">EN</a>
           <button class="round-button theme-button" type="button" data-theme-toggle aria-label="Змінити тему" title="Змінити тему">
             <svg class="icon theme-button__icon theme-button__icon--system" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="20px" height="20px">
               <path d="m19 9 1.25-2.75L23 5l-2.75-1.25L19 1l-1.25 2.75L15 5l2.75 1.25L19 9zm-7.5.5L9 4 6.5 9.5 1 12l5.5 2.5L9 20l2.5-5.5L17 12l-5.5-2.5zM19 15l-1.25 2.75L15 19l2.75 1.25L19 23l1.25-2.75L23 19l-2.75-1.25L19 15z"></path>
@@ -51,7 +53,7 @@
               <path d="M12.01 12c0-3.57 2.2-6.62 5.31-7.87.89-.36.75-1.69-.19-1.9-1.1-.24-2.27-.3-3.48-.14-4.51.6-8.12 4.31-8.59 8.83C4.44 16.93 9.13 22 15.01 22c.73 0 1.43-.08 2.12-.23.95-.21 1.1-1.53.2-1.9A8.46 8.46 0 0 1 12.01 12z"></path>
             </svg>
           </button>
-          <a class="pill pill--ink pill--compact t-label-large site-header__cv" rel="noopener" href="https://drive.google.com/file/d/1k1ToNQdIbi_jLq9UgeO7i1JdntXrmkbI/view?usp=sharing" target="_blank"><span>Отримати резюме</span></a>
+          <a class="pill pill--outline pill--compact t-label-large site-header__cv" rel="noopener" href="https://drive.google.com/file/d/1k1ToNQdIbi_jLq9UgeO7i1JdntXrmkbI/view?usp=sharing" target="_blank"><span>Відкрити резюме</span></a>
           <button class="round-button site-header__menu" popovertarget="mobile-menu" aria-label="Відкрити меню" title="Відкрити меню">
             <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="20px" height="20px">
               <path d="M4 18h16c.55 0 1-.45 1-1s-.45-1-1-1H4c-.55 0-1 .45-1 1s.45 1 1 1zm0-5h16c.55 0 1-.45 1-1s-.45-1-1-1H4c-.55 0-1 .45-1 1s.45 1 1 1zM3 7c0 .55.45 1 1 1h16c.55 0 1-.45 1-1s-.45-1-1-1H4c-.55 0-1 .45-1 1z"></path>
@@ -60,7 +62,7 @@
         </div>
       </div>
     </header>
-    <main class="site-main">
+    <main class="site-main" id="main">
       <section class="content-width projects">
         <div class="projects__header">
           <div class="page-intro">
@@ -83,9 +85,9 @@
           </div>
         </div>
         <div class="projects__grid">
-          <a class="project-card project-card--horizontal" aria-label="PortaPhone (WebTrit). White-label VoIP-софтфон для iOS, Android і Web: дзвінки через WebRTC, чат, голосова пошта й присутність. Flutter. Kotlin, WebRTC, SIP, Janus, BLoC, Drift, auto_route, Patrol, GitHub Actions" data-platform="flutter" href="/uk/portfolio/10">
+          <a class="project-card project-card--horizontal" data-platform="flutter" href="/uk/portfolio/10">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="PortaPhone (WebTrit)" loading="lazy" src="/images/porta_phone/scr1.webp"/>
@@ -95,7 +97,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">PortaPhone (WebTrit)</h3>
+                <h2 class="project-card__name t-headline-small">PortaPhone (WebTrit)</h2>
                 <span class="platform-tag platform-tag--flutter t-label-small">FLUTTER</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">
@@ -111,9 +113,9 @@
               <p class="project-card__stores t-label-medium">Google Play · App Store · GitHub</p>
             </div>
           </a>
-          <a class="project-card project-card--horizontal" aria-label="webtrit_callkeep. Федеративний Flutter-плагін, що передає VoIP-дзвінки в Android Telecom та iOS CallKit. Flutter. Kotlin, Android Telecom, ConnectionService, Foreground services, CallKit, PushKit" data-platform="flutter" href="/uk/portfolio/11">
+          <a class="project-card project-card--horizontal" data-platform="flutter" href="/uk/portfolio/11">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="webtrit_callkeep" loading="lazy" src="/images/callkeep/scr1.webp"/>
@@ -123,7 +125,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">webtrit_callkeep</h3>
+                <h2 class="project-card__name t-headline-small">webtrit_callkeep</h2>
                 <span class="platform-tag platform-tag--flutter t-label-small">FLUTTER</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">Федеративний Flutter-плагін, що передає VoIP-дзвінки в Android Telecom та iOS CallKit</p>
@@ -137,9 +139,9 @@
               <p class="project-card__stores t-label-medium">GitHub</p>
             </div>
           </a>
-          <a class="project-card project-card--horizontal" aria-label="Alias AI. Гра в слова для компанії 23 мовами, офлайн або в онлайн-кімнатах з голосовим чатом. Flutter. WebSocket, Голосовий чат, Локалізація" data-platform="flutter" href="/uk/portfolio/12">
+          <a class="project-card project-card--horizontal" data-platform="flutter" href="/uk/portfolio/12">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="Alias AI" loading="lazy" src="/images/alias_ai/scr1.webp"/>
@@ -149,7 +151,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">Alias AI</h3>
+                <h2 class="project-card__name t-headline-small">Alias AI</h2>
                 <span class="platform-tag platform-tag--flutter t-label-small">FLUTTER</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">Гра в слова для компанії 23 мовами, офлайн або в онлайн-кімнатах з голосовим чатом</p>
@@ -162,9 +164,9 @@
               <p class="project-card__stores t-label-medium">Google Play</p>
             </div>
           </a>
-          <a class="project-card project-card--horizontal" aria-label="Портфоліо. Місце, де описуються поточні навички та демонструється, що було зроблено. Flutter. BLoC, Web, Lottie, Octo image, Url launcher, get_it, injectable, json_annotation" data-platform="flutter" href="/uk/portfolio/0">
+          <a class="project-card project-card--horizontal" data-platform="flutter" href="/uk/portfolio/0">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="Портфоліо" loading="lazy" src="/images/pt/scr1.webp"/>
@@ -174,7 +176,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">Портфоліо</h3>
+                <h2 class="project-card__name t-headline-small">Портфоліо</h2>
                 <span class="platform-tag platform-tag--flutter t-label-small">FLUTTER</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">Місце, де описуються поточні навички та демонструється, що було зроблено</p>
@@ -188,9 +190,9 @@
               <p class="project-card__stores t-label-medium">GitHub</p>
             </div>
           </a>
-          <a class="project-card project-card--horizontal" aria-label="Alias. Гра в слова 'Alias' або 'Charades' - це нова безкоштовна версія всесвітньо відомої гри на дошці 'Alias'. Мета гри 'Alias' - пояснити слова членам команди. За кожне слово, яке правильно вгадує один із ваших товаришів по команді, ваша команда отримує очко. Наш додаток дозволяє грати в 'Alias' будь-де, без надмірної кількості паперових карток і дошки. Тепер ви можете додавати набори на будь-якій мові. Грайте власними наборами з друзями або діліться ними з усім світом. Круто, чи не так? Перевірте це тут: https://getalias.co/ Найкращою особливістю безкоштовного 'Alias' є тематичні набори слів. Ми вже підготували набори 'Космос', 'Вечірка' і 'Їжа'. Ми плануємо створювати багато інших наборів найближчим часом. Ви також можете грати в стандартний 'Alias', вибираючи рівень складності та граючи із випадковим набором слів. У цій версії також доступний окремий режим гри в 'Alias' для дітей з картинками поруч із словами. 'Alias' - це чудова гра як для невеликих, так і для великих груп. Маєте вечірку або пікнік? Не знаєте, що робити з родиною в дощовий день? Ви можете грати в 'Alias'. Вона чудово підходить для всіх вікових груп. Вам потрібно щонайменше чотири особи та додаток.&quot;,. Android. Java, RX, Auth, Jetpack, Room" data-platform="android" href="/uk/portfolio/1">
+          <a class="project-card project-card--horizontal" data-platform="android" href="/uk/portfolio/1">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="Alias" loading="lazy" src="/images/al/scr10.webp"/>
@@ -200,7 +202,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">Alias</h3>
+                <h2 class="project-card__name t-headline-small">Alias</h2>
                 <span class="platform-tag platform-tag--android t-label-small">ANDROID</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">
@@ -216,9 +218,9 @@
               <p class="project-card__stores t-label-medium">Google Play</p>
             </div>
           </a>
-          <a class="project-card project-card--horizontal" aria-label="mPet. Мобільний додаток для зберігання та обміну медичними та оздоровчими даними про домашніх тварин та пошуку корисної інформації про них. Flutter. BLoC, Google Map, Permission, Notification" data-platform="flutter" href="/uk/portfolio/2">
+          <a class="project-card project-card--horizontal" data-platform="flutter" href="/uk/portfolio/2">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="mPet" loading="lazy" src="/images/mp/scr5.webp"/>
@@ -228,7 +230,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">mPet</h3>
+                <h2 class="project-card__name t-headline-small">mPet</h2>
                 <span class="platform-tag platform-tag--flutter t-label-small">FLUTTER</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">
@@ -244,9 +246,9 @@
               <p class="project-card__stores t-label-medium">Google Play · App Store</p>
             </div>
           </a>
-          <a class="project-card project-card--horizontal" aria-label="Columbus Coffee Rewards. Додаток лояльності, який дозволяє клієнтам Columbus Coffee заробляти бали та знаходити найближчі заклади. Android. Navigator, Google Map, JetPack, Notification, QR, Система токенів" data-platform="android" href="/uk/portfolio/3">
+          <a class="project-card project-card--horizontal" data-platform="android" href="/uk/portfolio/3">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="Columbus Coffee Rewards" loading="lazy" src="/images/cl/scr1.webp"/>
@@ -256,7 +258,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">Columbus Coffee Rewards</h3>
+                <h2 class="project-card__name t-headline-small">Columbus Coffee Rewards</h2>
                 <span class="platform-tag platform-tag--android t-label-small">ANDROID</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">
@@ -274,9 +276,9 @@
               <p class="project-card__stores t-label-medium">Google Play</p>
             </div>
           </a>
-          <a class="project-card project-card--horizontal" aria-label="Foodie Family. Foodie Family - зручний сервіс для замовлення та доставки готових страв з ресторанів!. Flutter. Dart, Redux, Авторизація за номером, Сповіщення, Локатор" data-platform="flutter" href="/uk/portfolio/4">
+          <a class="project-card project-card--horizontal" data-platform="flutter" href="/uk/portfolio/4">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="Foodie Family" loading="lazy" src="/images/ff/scr1.webp"/>
@@ -286,7 +288,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">Foodie Family</h3>
+                <h2 class="project-card__name t-headline-small">Foodie Family</h2>
                 <span class="platform-tag platform-tag--flutter t-label-small">FLUTTER</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">Foodie Family - зручний сервіс для замовлення та доставки готових страв з ресторанів!</p>
@@ -300,9 +302,9 @@
               <p class="project-card__stores t-label-medium">Google Play</p>
             </div>
           </a>
-          <a class="project-card project-card--horizontal" aria-label="Lune. Ми використовували концепцію дизайну чистої архітектури BLoC для інтерфейсу користувача (UI). Це дозволило нам розділити шари і не занадто сильно пов'язувати компоненти між собою. Воно також дозволяє змінювати логіку додатка з мінімальними змінами в компонентах інтерфейсу користувача. Модульність надає можливість змінювати компоненти без впливу на інші компоненти та додавати залежності при необхідності.. Flutter. Спеціалізований плагін, Оплата, Bloc, Модульність" data-platform="flutter" href="/uk/portfolio/5">
+          <a class="project-card project-card--horizontal" data-platform="flutter" href="/uk/portfolio/5">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="Lune" loading="lazy" src="/images/ln/scr4.webp"/>
@@ -312,7 +314,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">Lune</h3>
+                <h2 class="project-card__name t-headline-small">Lune</h2>
                 <span class="platform-tag platform-tag--flutter t-label-small">FLUTTER</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">
@@ -329,9 +331,9 @@
               </div>
             </div>
           </a>
-          <a class="project-card project-card--horizontal" aria-label="Arrkas. Мобільний додаток для покупки та продажу безконтактних купонів, спрямований на саудівських роздрібних торговців і споживачів. Android. Dagger, MVP, MAP" data-platform="android" href="/uk/portfolio/6">
+          <a class="project-card project-card--horizontal" data-platform="android" href="/uk/portfolio/6">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="Arrkas" loading="lazy" src="/images/ar/scr1.webp"/>
@@ -341,7 +343,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">Arrkas</h3>
+                <h2 class="project-card__name t-headline-small">Arrkas</h2>
                 <span class="platform-tag platform-tag--android t-label-small">ANDROID</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">
@@ -356,9 +358,9 @@
               <p class="project-card__stores t-label-medium">Google Play</p>
             </div>
           </a>
-          <a class="project-card project-card--horizontal" aria-label="Daberli. Застосунок доставки з входом за телефоном, Apple Pay, арабською й англійською та вибором місця доставки на мапі. Flutter. BLoC, Google Map, Dart, Локалізація, Redux, Apple Pay, Оплата, Сповіщення, Вкладена навігація, Спільні налаштування, get_it, redux_epics, crashlytics, chopper" data-platform="flutter" href="/uk/portfolio/7">
+          <a class="project-card project-card--horizontal" data-platform="flutter" href="/uk/portfolio/7">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="Daberli" loading="lazy" src="/images/db/scr1.webp"/>
@@ -368,7 +370,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">Daberli</h3>
+                <h2 class="project-card__name t-headline-small">Daberli</h2>
                 <span class="platform-tag platform-tag--flutter t-label-small">FLUTTER</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">
@@ -383,9 +385,9 @@
               </div>
             </div>
           </a>
-          <a class="project-card project-card--horizontal" aria-label="NightApp. Теплова карта, яка показує живу відвідуваність барів, нічних клубів, ресторанів та караоке. Android. MVP, Google Map, Google Services, Firebase, Спеціальний вигляд, Canvas, Спеціальні маркери" data-platform="android" href="/uk/portfolio/8">
+          <a class="project-card project-card--horizontal" data-platform="android" href="/uk/portfolio/8">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="NightApp" loading="lazy" src="/images/ng/scr1.webp"/>
@@ -395,7 +397,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">NightApp</h3>
+                <h2 class="project-card__name t-headline-small">NightApp</h2>
                 <span class="platform-tag platform-tag--android t-label-small">ANDROID</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">Теплова карта, яка показує живу відвідуваність барів, нічних клубів, ресторанів та караоке</p>
@@ -408,9 +410,9 @@
               </div>
             </div>
           </a>
-          <a class="project-card project-card--horizontal" aria-label="Slaywoke. Локаційна соціальна мережа для знайомства з новими людьми в школах та університетах. Flutter. BLoC, Google Map, Redux, Локатор, Зображення, Відео, Запис, Спеціальний плагін, Оптимізація" data-platform="flutter" href="/uk/portfolio/9">
+          <a class="project-card project-card--horizontal" data-platform="flutter" href="/uk/portfolio/9">
             <div class="project-card__frame">
-              <div class="phone-frame phone-frame--cardHorizontal">
+              <div class="phone-frame phone-frame--card-horizontal">
                 <div class="phone-frame__phone">
                   <div class="phone-frame__screen">
                     <img alt="Slaywoke" loading="lazy" src="/images/sl/scr2.webp"/>
@@ -420,7 +422,7 @@
             </div>
             <div class="project-card__text">
               <div class="project-card__title project-card__title--wrap">
-                <h3 class="project-card__name t-headline-small">Slaywoke</h3>
+                <h2 class="project-card__name t-headline-small">Slaywoke</h2>
                 <span class="platform-tag platform-tag--flutter t-label-small">FLUTTER</span>
               </div>
               <p class="project-card__summary t-body-small t-tablet-body-medium">Локаційна соціальна мережа для знайомства з новими людьми в школах та університетах</p>
@@ -455,10 +457,9 @@
           </div>
           <div class="site-footer__socials">
             <a class="site-footer__social t-label-large" rel="noopener" href="https://t.me/ISerdun" target="_blank">Telegram</a>
-            <a class="site-footer__social t-label-large" rel="noopener" href="https://github.com/SERDUN" target="_blank">Github</a>
-            <a class="site-footer__social t-label-large" rel="noopener" href="https://www.linkedin.com/in/serdun" target="_blank">Linkedin</a>
-            <a class="site-footer__social t-label-large" rel="noopener" href="https://www.instagram.com/i_serdun" target="_blank">Instagram</a>
-            <a class="site-footer__social t-label-large" rel="noopener" href="https://facebook.com/100014314170900" target="_blank">Facebook</a>
+            <a class="site-footer__social t-label-large" rel="noopener" href="https://www.linkedin.com/in/serdun" target="_blank">LinkedIn</a>
+            <a class="site-footer__social t-label-large" rel="noopener" href="https://github.com/SERDUN" target="_blank">GitHub</a>
+            <a class="site-footer__social t-label-large" rel="noopener" href="https://drive.google.com/file/d/1k1ToNQdIbi_jLq9UgeO7i1JdntXrmkbI/view?usp=sharing" target="_blank">Резюме</a>
           </div>
         </div>
         <div class="site-footer__bottom">
@@ -474,7 +475,7 @@
     <div id="mobile-menu" class="mobile-menu" popover>
       <div class="mobile-menu__handle" aria-hidden="true"></div>
       <nav>
-        <a class="mobile-menu__item t-title-large" href="/uk"><span>Резюме</span></a>
+        <a class="mobile-menu__item t-title-large" href="/uk"><span>Головна</span></a>
         <a class="mobile-menu__item mobile-menu__item--selected t-title-large" aria-current="page" href="/uk/portfolio">
           <span>Проєкти</span>
           <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="24px" height="24px">
@@ -485,9 +486,9 @@
         <a class="mobile-menu__item t-title-large" href="/uk/useful"><span>Корисне</span></a>
       </nav>
       <a class="pill pill--filled t-label-large mobile-menu__cv" rel="noopener" href="https://drive.google.com/file/d/1k1ToNQdIbi_jLq9UgeO7i1JdntXrmkbI/view?usp=sharing" target="_blank">
-        <span>Отримати резюме</span>
+        <span>Відкрити резюме</span>
         <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
-          <path d="M11 5v11.17l-4.88-4.88c-.39-.39-1.03-.39-1.42 0a.996.996 0 0 0 0 1.41l6.59 6.59c.39.39 1.02.39 1.41 0l6.59-6.59a.996.996 0 1 0-1.41-1.41L13 16.17V5c0-.55-.45-1-1-1s-1 .45-1 1z"></path>
+          <path d="M7.7 17.7a1 1 0 0 1-1.4-1.4L13.6 9H9a1 1 0 0 1 0-2h7a1 1 0 0 1 1 1v7a1 1 0 1 1-2 0v-4.6l-7.3 7.3z"></path>
         </svg>
       </a>
     </div>
