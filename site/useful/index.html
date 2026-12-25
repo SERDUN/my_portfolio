@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <script>
+      try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){document.documentElement.dataset.theme=t;document.documentElement.dataset.themePreference=t}}catch(e){}
+    </script>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500&amp;family=Manrope:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400&amp;family=Playfair+Display:wght@400;500&amp;display=swap" rel="stylesheet"/>
+    <link href="/styles.css" rel="stylesheet"/>
+    <script src="/theme.js" defer></script>
+    <title>Useful commands · Dmytro Serdun</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="description" content="This tab does not have any informative meaning for third-party users, it is only the commands I often use that I usually forget."/>
+    <script src="/copy.js" defer></script>
+    <link rel="canonical" href="https://serdun.online/useful"/>
+    <link rel="alternate" hreflang="en" href="https://serdun.online/useful"/>
+    <link rel="alternate" hreflang="uk" href="https://serdun.online/uk/useful"/>
+    <link rel="alternate" hreflang="x-default" href="https://serdun.online/useful"/>
+    <meta property="og:type" content="website"/>
+    <meta property="og:url" content="https://serdun.online/useful"/>
+    <meta property="og:title" content="Useful commands · Dmytro Serdun"/>
+    <meta property="og:description" content="This tab does not have any informative meaning for third-party users, it is only the commands I often use that I usually forget."/>
+    <meta property="og:image" content="https://serdun.online/images/preview.jpg"/>
+    <meta name="twitter:card" content="summary"/>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="content-width site-header__row">
+        <a class="site-header__wordmark t-title-large" aria-label="Dmytro Serdun, home page" href="/">Dmytro Serdun</a>
+        <nav class="site-header__nav" aria-label="Main navigation">
+          <a class="nav-link t-title-small" href="/">Home</a>
+          <a class="nav-link t-title-small" href="/portfolio">Projects</a>
+          <a class="nav-link t-title-small" href="/contacts">Contact</a>
+        </nav>
+        <div class="site-header__actions">
+          <div class="language-toggle" role="group" aria-label="Language">
+            <a class="language-toggle__pill language-toggle__pill--selected t-label-small" hreflang="en" lang="en" aria-label="EN, English" aria-current="true" href="/useful">EN</a>
+            <a class="language-toggle__pill t-label-small" hreflang="uk" lang="uk" aria-label="UK, Українська" href="/uk/useful">UK</a>
+          </div>
+          <a class="round-button language-toggle-compact t-label-small" hreflang="uk" aria-label="EN, switch language to Українська" href="/uk/useful">EN</a>
+          <button class="round-button theme-button" type="button" data-theme-toggle aria-label="Switch theme" title="Switch theme">
+            <svg class="icon theme-button__icon theme-button__icon--system" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="20px" height="20px">
+              <path d="m19 9 1.25-2.75L23 5l-2.75-1.25L19 1l-1.25 2.75L15 5l2.75 1.25L19 9zm-7.5.5L9 4 6.5 9.5 1 12l5.5 2.5L9 20l2.5-5.5L17 12l-5.5-2.5zM19 15l-1.25 2.75L15 19l2.75 1.25L19 23l1.25-2.75L23 19l-2.75-1.25L19 15z"></path>
+            </svg>
+            <svg class="icon theme-button__icon theme-button__icon--light" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="20px" height="20px">
+              <path d="m6.05 4.14-.39-.39a.993.993 0 0 0-1.4 0l-.01.01a.984.984 0 0 0 0 1.4l.39.39c.39.39 1.01.39 1.4 0l.01-.01a.984.984 0 0 0 0-1.4zM3.01 10.5H1.99c-.55 0-.99.44-.99.99v.01c0 .55.44.99.99.99H3c.56.01 1-.43 1-.98v-.01c0-.56-.44-1-.99-1zm9-9.95H12c-.56 0-1 .44-1 .99v.96c0 .55.44.99.99.99H12c.56.01 1-.43 1-.98v-.97c0-.55-.44-.99-.99-.99zm7.74 3.21c-.39-.39-1.02-.39-1.41-.01l-.39.39a.984.984 0 0 0 0 1.4l.01.01c.39.39 1.02.39 1.4 0l.39-.39a.984.984 0 0 0 0-1.4zm-1.81 15.1.39.39a.996.996 0 1 0 1.41-1.41l-.39-.39a.993.993 0 0 0-1.4 0c-.4.4-.4 1.02-.01 1.41zM20 11.49v.01c0 .55.44.99.99.99H22c.55 0 .99-.44.99-.99v-.01c0-.55-.44-.99-.99-.99h-1.01c-.55 0-.99.44-.99.99zM12 5.5c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6-2.69-6-6-6zm-.01 16.95H12c.55 0 .99-.44.99-.99v-.96c0-.55-.44-.99-.99-.99h-.01c-.55 0-.99.44-.99.99v.96c0 .55.44.99.99.99zm-7.74-3.21c.39.39 1.02.39 1.41 0l.39-.39a.993.993 0 0 0 0-1.4l-.01-.01a.996.996 0 0 0-1.41 0l-.39.39c-.38.4-.38 1.02.01 1.41z"></path>
+            </svg>
+            <svg class="icon theme-button__icon theme-button__icon--dark" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="20px" height="20px">
+              <path d="M12.01 12c0-3.57 2.2-6.62 5.31-7.87.89-.36.75-1.69-.19-1.9-1.1-.24-2.27-.3-3.48-.14-4.51.6-8.12 4.31-8.59 8.83C4.44 16.93 9.13 22 15.01 22c.73 0 1.43-.08 2.12-.23.95-.21 1.1-1.53.2-1.9A8.46 8.46 0 0 1 12.01 12z"></path>
+            </svg>
+          </button>
+          <a class="pill pill--ink pill--compact t-label-large site-header__cv" rel="noopener" href="https://drive.google.com/file/d/1k1ToNQdIbi_jLq9UgeO7i1JdntXrmkbI/view?usp=sharing" target="_blank"><span>Download CV</span></a>
+          <button class="round-button site-header__menu" popovertarget="mobile-menu" aria-label="Open menu" title="Open menu">
+            <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="20px" height="20px">
+              <path d="M4 18h16c.55 0 1-.45 1-1s-.45-1-1-1H4c-.55 0-1 .45-1 1s.45 1 1 1zm0-5h16c.55 0 1-.45 1-1s-.45-1-1-1H4c-.55 0-1 .45-1 1s.45 1 1 1zM3 7c0 .55.45 1 1 1h16c.55 0 1-.45 1-1s-.45-1-1-1H4c-.55 0-1 .45-1 1z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="site-main">
+      <section class="content-width top-page">
+        <div class="page-intro">
+          <span class="eyebrow t-label-small">Useful</span>
+          <h1 class="page-intro__title t-headline-large t-tablet-display-medium">Useful commands</h1>
+          <p class="page-intro__description t-body-medium">
+            This tab does not have any informative meaning for third-party users, it is only the commands I often use that I usually forget.
+          </p>
+        </div>
+        <div class="top-page__body useful-groups">
+          <div class="command-group">
+            <div class="command-group__title"><h2 class="t-headline-small">Flutter</h2><span class="t-label-small">8</span></div>
+            <div class="command-group__list">
+              <div class="command">
+                <h3 class="t-title-small">Run build_runner with delete-conflicting-outputs</h3>
+                <div class="command__box">
+                  <code class="command__code">flutter pub run build_runner build --delete-conflicting-outputs</code>
+                  <button class="command__copy t-label-large" type="button" data-copy="flutter pub run build_runner build --delete-conflicting-outputs" data-label-copied="Copied: Run build_runner with delete-conflicting-outputs" aria-label="Copy: Run build_runner with delete-conflicting-outputs">
+                    <svg class="icon command__icon-copy" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M15 20H5V7c0-.55-.45-1-1-1s-1 .45-1 1v13c0 1.1.9 2 2 2h10c.55 0 1-.45 1-1s-.45-1-1-1zm5-4V4c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h9c1.1 0 2-.9 2-2zm-2 0H9V4h9v12z"></path>
+                    </svg>
+                    <svg class="icon command__icon-copied" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M9 16.17 5.53 12.7a.996.996 0 1 0-1.41 1.41l4.18 4.18c.39.39 1.02.39 1.41 0L20.29 7.71a.996.996 0 1 0-1.41-1.41L9 16.17z"></path>
+                    </svg>
+                    <span class="command__label-copy">Copy</span>
+                    <span class="command__label-copied">Copied</span>
+                  </button>
+                </div>
+              </div>
+              <hr class="command-group__divider"/>
+              <div class="command">
+                <h3 class="t-title-small">Generate localization files</h3>
+                <div class="command__box">
+                  <code class="command__code">flutter gen-l10n</code>
+                  <button class="command__copy t-label-large" type="button" data-copy="flutter gen-l10n" data-label-copied="Copied: Generate localization files" aria-label="Copy: Generate localization files">
+                    <svg class="icon command__icon-copy" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M15 20H5V7c0-.55-.45-1-1-1s-1 .45-1 1v13c0 1.1.9 2 2 2h10c.55 0 1-.45 1-1s-.45-1-1-1zm5-4V4c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h9c1.1 0 2-.9 2-2zm-2 0H9V4h9v12z"></path>
+                    </svg>
+                    <svg class="icon command__icon-copied" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M9 16.17 5.53 12.7a.996.996 0 1 0-1.41 1.41l4.18 4.18c.39.39 1.02.39 1.41 0L20.29 7.71a.996.996 0 1 0-1.41-1.41L9 16.17z"></path>
+                    </svg>
+                    <span class="command__label-copy">Copy</span>
+                    <span class="command__label-copied">Copied</span>
+                  </button>
+                </div>
+              </div>
+              <hr class="command-group__divider"/>
+              <div class="command">
+                <h3 class="t-title-small">Generate Flutter code using fluttergen</h3>
+                <div class="command__box">
+                  <code class="command__code">fluttergen</code>
+                  <button class="command__copy t-label-large" type="button" data-copy="fluttergen" data-label-copied="Copied: Generate Flutter code using fluttergen" aria-label="Copy: Generate Flutter code using fluttergen">
+                    <svg class="icon command__icon-copy" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M15 20H5V7c0-.55-.45-1-1-1s-1 .45-1 1v13c0 1.1.9 2 2 2h10c.55 0 1-.45 1-1s-.45-1-1-1zm5-4V4c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h9c1.1 0 2-.9 2-2zm-2 0H9V4h9v12z"></path>
+                    </svg>
+                    <svg class="icon command__icon-copied" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M9 16.17 5.53 12.7a.996.996 0 1 0-1.41 1.41l4.18 4.18c.39.39 1.02.39 1.41 0L20.29 7.71a.996.996 0 1 0-1.41-1.41L9 16.17z"></path>
+                    </svg>
+                    <span class="command__label-copy">Copy</span>
+                    <span class="command__label-copied">Copied</span>
+                  </button>
+                </div>
+              </div>
+              <hr class="command-group__divider"/>
+              <div class="command">
+                <h3 class="t-title-small">Generate Flutter Native Splash screen</h3>
+                <div class="command__box">
+                  <code class="command__code">dart run flutter_native_splash:create</code>
+                  <button class="command__copy t-label-large" type="button" data-copy="dart run flutter_native_splash:create" data-label-copied="Copied: Generate Flutter Native Splash screen" aria-label="Copy: Generate Flutter Native Splash screen">
+                    <svg class="icon command__icon-copy" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M15 20H5V7c0-.55-.45-1-1-1s-1 .45-1 1v13c0 1.1.9 2 2 2h10c.55 0 1-.45 1-1s-.45-1-1-1zm5-4V4c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h9c1.1 0 2-.9 2-2zm-2 0H9V4h9v12z"></path>
+                    </svg>
+                    <svg class="icon command__icon-copied" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M9 16.17 5.53 12.7a.996.996 0 1 0-1.41 1.41l4.18 4.18c.39.39 1.02.39 1.41 0L20.29 7.71a.996.996 0 1 0-1.41-1.41L9 16.17z"></path>
+                    </svg>
+                    <span class="command__label-copy">Copy</span>
+                    <span class="command__label-copied">Copied</span>
+                  </button>
+                </div>
+              </div>
+              <hr class="command-group__divider"/>
+              <div class="command">
+                <h3 class="t-title-small">Generate Flutter launcher icons</h3>
+                <div class="command__box">
+                  <code class="command__code">flutter pub run flutter_launcher_icons</code>
+                  <button class="command__copy t-label-large" type="button" data-copy="flutter pub run flutter_launcher_icons" data-label-copied="Copied: Generate Flutter launcher icons" aria-label="Copy: Generate Flutter launcher icons">
+                    <svg class="icon command__icon-copy" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M15 20H5V7c0-.55-.45-1-1-1s-1 .45-1 1v13c0 1.1.9 2 2 2h10c.55 0 1-.45 1-1s-.45-1-1-1zm5-4V4c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h9c1.1 0 2-.9 2-2zm-2 0H9V4h9v12z"></path>
+                    </svg>
+                    <svg class="icon command__icon-copied" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M9 16.17 5.53 12.7a.996.996 0 1 0-1.41 1.41l4.18 4.18c.39.39 1.02.39 1.41 0L20.29 7.71a.996.996 0 1 0-1.41-1.41L9 16.17z"></path>
+                    </svg>
+                    <span class="command__label-copy">Copy</span>
+                    <span class="command__label-copied">Copied</span>
+                  </button>
+                </div>
+              </div>
+              <hr class="command-group__divider"/>
+              <div class="command">
+                <h3 class="t-title-small">Configure FlutterFire with specific project and platforms</h3>
+                <div class="command__box">
+                  <code class="command__code">flutterfire configure --project-name=webtrit-voip-softphone --platforms=android,ios,web</code>
+                  <button class="command__copy t-label-large" type="button" data-copy="flutterfire configure --project-name=webtrit-voip-softphone --platforms=android,ios,web" data-label-copied="Copied: Configure FlutterFire with specific project and platforms" aria-label="Copy: Configure FlutterFire with specific project and platforms">
+                    <svg class="icon command__icon-copy" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M15 20H5V7c0-.55-.45-1-1-1s-1 .45-1 1v13c0 1.1.9 2 2 2h10c.55 0 1-.45 1-1s-.45-1-1-1zm5-4V4c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h9c1.1 0 2-.9 2-2zm-2 0H9V4h9v12z"></path>
+                    </svg>
+                    <svg class="icon command__icon-copied" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M9 16.17 5.53 12.7a.996.996 0 1 0-1.41 1.41l4.18 4.18c.39.39 1.02.39 1.41 0L20.29 7.71a.996.996 0 1 0-1.41-1.41L9 16.17z"></path>
+                    </svg>
+                    <span class="command__label-copy">Copy</span>
+                    <span class="command__label-copied">Copied</span>
+                  </button>
+                </div>
+              </div>
+              <hr class="command-group__divider"/>
+              <div class="command">
+                <h3 class="t-title-small">Configure FlutterFire</h3>
+                <div class="command__box">
+                  <code class="command__code">flutterfire configure</code>
+                  <button class="command__copy t-label-large" type="button" data-copy="flutterfire configure" data-label-copied="Copied: Configure FlutterFire" aria-label="Copy: Configure FlutterFire">
+                    <svg class="icon command__icon-copy" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M15 20H5V7c0-.55-.45-1-1-1s-1 .45-1 1v13c0 1.1.9 2 2 2h10c.55 0 1-.45 1-1s-.45-1-1-1zm5-4V4c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h9c1.1 0 2-.9 2-2zm-2 0H9V4h9v12z"></path>
+                    </svg>
+                    <svg class="icon command__icon-copied" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M9 16.17 5.53 12.7a.996.996 0 1 0-1.41 1.41l4.18 4.18c.39.39 1.02.39 1.41 0L20.29 7.71a.996.996 0 1 0-1.41-1.41L9 16.17z"></path>
+                    </svg>
+                    <span class="command__label-copy">Copy</span>
+                    <span class="command__label-copied">Copied</span>
+                  </button>
+                </div>
+              </div>
+              <hr class="command-group__divider"/>
+              <div class="command">
+                <h3 class="t-title-small">Generate code using Pigeon with input file 'pigeons/callkeep.messages.dart'</h3>
+                <div class="command__box">
+                  <code class="command__code">dart run pigeon --input pigeons/callkeep.messages.dart</code>
+                  <button class="command__copy t-label-large" type="button" data-copy="dart run pigeon --input pigeons/callkeep.messages.dart" data-label-copied="Copied: Generate code using Pigeon with input file 'pigeons/callkeep.messages.dart'" aria-label="Copy: Generate code using Pigeon with input file 'pigeons/callkeep.messages.dart'">
+                    <svg class="icon command__icon-copy" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M15 20H5V7c0-.55-.45-1-1-1s-1 .45-1 1v13c0 1.1.9 2 2 2h10c.55 0 1-.45 1-1s-.45-1-1-1zm5-4V4c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h9c1.1 0 2-.9 2-2zm-2 0H9V4h9v12z"></path>
+                    </svg>
+                    <svg class="icon command__icon-copied" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M9 16.17 5.53 12.7a.996.996 0 1 0-1.41 1.41l4.18 4.18c.39.39 1.02.39 1.41 0L20.29 7.71a.996.996 0 1 0-1.41-1.41L9 16.17z"></path>
+                    </svg>
+                    <span class="command__label-copy">Copy</span>
+                    <span class="command__label-copied">Copied</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="command-group">
+            <div class="command-group__title"><h2 class="t-headline-small">Git</h2><span class="t-label-small">8</span></div>
+            <div class="command-group__list">
+              <div class="command">
+                <h3 class="t-title-small">Moves HEAD to previous commit, but leaves changes staged.</h3>
+                <div class="command__box">
+                  <code class="command__code">git reset HEAD~</code>
+                  <button class="command__copy t-label-large" type="button" data-copy="git reset HEAD~" data-label-copied="Copied: Moves HEAD to previous commit, but leaves changes staged." aria-label="Copy: Moves HEAD to previous commit, but leaves changes staged.">
+                    <svg class="icon command__icon-copy" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M15 20H5V7c0-.55-.45-1-1-1s-1 .45-1 1v13c0 1.1.9 2 2 2h10c.55 0 1-.45 1-1s-.45-1-1-1zm5-4V4c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h9c1.1 0 2-.9 2-2zm-2 0H9V4h9v12z"></path>
+                    </svg>
+                    <svg class="icon command__icon-copied" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M9 16.17 5.53 12.7a.996.996 0 1 0-1.41 1.41l4.18 4.18c.39.39 1.02.39 1.41 0L20.29 7.71a.996.996 0 1 0-1.41-1.41L9 16.17z"></path>
+                    </svg>
+                    <span class="command__label-copy">Copy</span>
+                    <span class="command__label-copied">Copied</span>
+                  </button>
+                </div>
+              </div>
+              <hr class="command-group__divider"/>
+              <div class="command">
+                <h3 class="t-title-small">Cancels a merge in progress, discarding changes.</h3>
+                <div class="command__box">
+                  <code class="command__code">git merge --abort</code>
+                  <button class="command__copy t-label-large" type="button" data-copy="git merge --abort" data-label-copied="Copied: Cancels a merge in progress, discarding changes." aria-label="Copy: Cancels a merge in progress, discarding changes.">
+                    <svg class="icon command__icon-copy" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M15 20H5V7c0-.55-.45-1-1-1s-1 .45-1 1v13c0 1.1.9 2 2 2h10c.55 0 1-.45 1-1s-.45-1-1-1zm5-4V4c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h9c1.1 0 2-.9 2-2zm-2 0H9V4h9v12z"></path>
+                    </svg>
+                    <svg class="icon command__icon-copied" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M9 16.17 5.53 12.7a.996.996 0 1 0-1.41 1.41l4.18 4.18c.39.39 1.02.39 1.41 0L20.29 7.71a.996.996 0 1 0-1.41-1.41L9 16.17z"></path>
+                    </svg>
+                    <span class="command__label-copy">Copy</span>
+                    <span class="command__label-copied">Copied</span>
+                  </button>
+                </div>
+              </div>
+              <hr class="command-group__divider"/>
+              <div class="command">
+                <h3 class="t-title-small">Reset HEAD to previous commit</h3>
+                <div class="command__box">
+                  <code class="command__code">git reset HEAD~</code>
+                  <button class="command__copy t-label-large" type="button" data-copy="git reset HEAD~" data-label-copied="Copied: Reset HEAD to previous commit" aria-label="Copy: Reset HEAD to previous commit">
+                    <svg class="icon command__icon-copy" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M15 20H5V7c0-.55-.45-1-1-1s-1 .45-1 1v13c0 1.1.9 2 2 2h10c.55 0 1-.45 1-1s-.45-1-1-1zm5-4V4c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h9c1.1 0 2-.9 2-2zm-2 0H9V4h9v12z"></path>
+                    </svg>
+                    <svg class="icon command__icon-copied" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M9 16.17 5.53 12.7a.996.996 0 1 0-1.41 1.41l4.18 4.18c.39.39 1.02.39 1.41 0L20.29 7.71a.996.996 0 1 0-1.41-1.41L9 16.17z"></path>
+                    </svg>
+                    <span class="command__label-copy">Copy</span>
+                    <span class="command__label-copied">Copied</span>
+                  </button>
+                </div>
+              </div>
+              <hr class="command-group__divider"/>
+              <div class="command">
+                <h3 class="t-title-small">Tag a version</h3>
+                <div class="command__box">
+                  <code class="command__code">git tag v0.0.98</code>
+                  <button class="command__copy t-label-large" type="button" data-copy="git tag v0.0.98" data-label-copied="Copied: Tag a version" aria-label="Copy: Tag a version">
+                    <svg class="icon command__icon-copy" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M15 20H5V7c0-.55-.45-1-1-1s-1 .45-1 1v13c0 1.1.9 2 2 2h10c.55 0 1-.45 1-1s-.45-1-1-1zm5-4V4c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h9c1.1 0 2-.9 2-2zm-2 0H9V4h9v12z"></path>
+                    </svg>
+                    <svg class="icon command__icon-copied" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M9 16.17 5.53 12.7a.996.996 0 1 0-1.41 1.41l4.18 4.18c.39.39 1.02.39 1.41 0L20.29 7.71a.996.996 0 1 0-1.41-1.41L9 16.17z"></path>
+                    </svg>
+                    <span class="command__label-copy">Copy</span>
+                    <span class="command__label-copied">Copied</span>
+                  </button>
+                </div>
+              </div>
+              <hr class="command-group__divider"/>
+              <div class="command">
+                <h3 class="t-title-small">Push a tag to the 'develop' branch</h3>
+                <div class="command__box">
+                  <code class="command__code">git push origin develop v0.0.98</code>
+                  <button class="command__copy t-label-large" type="button" data-copy="git push origin develop v0.0.98" data-label-copied="Copied: Push a tag to the 'develop' branch" aria-label="Copy: Push a tag to the 'develop' branch">
+                    <svg class="icon command__icon-copy" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M15 20H5V7c0-.55-.45-1-1-1s-1 .45-1 1v13c0 1.1.9 2 2 2h10c.55 0 1-.45 1-1s-.45-1-1-1zm5-4V4c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h9c1.1 0 2-.9 2-2zm-2 0H9V4h9v12z"></path>
+                    </svg>
+                    <svg class="icon command__icon-copied" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M9 16.17 5.53 12.7a.996.996 0 1 0-1.41 1.41l4.18 4.18c.39.39 1.02.39 1.41 0L20.29 7.71a.996.996 0 1 0-1.41-1.41L9 16.17z"></path>
+                    </svg>
+                    <span class="command__label-copy">Copy</span>
+                    <span class="command__label-copied">Copied</span>
+                  </button>
+                </div>
+              </div>
+              <hr class="command-group__divider"/>
+              <div class="command">
+                <h3 class="t-title-small">Abort a merge in progress</h3>
+                <div class="command__box">
+                  <code class="command__code">git merge --abort</code>
+                  <button class="command__copy t-label-large" type="button" data-copy="git merge --abort" data-label-copied="Copied: Abort a merge in progress" aria-label="Copy: Abort a merge in progress">
+                    <svg class="icon command__icon-copy" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M15 20H5V7c0-.55-.45-1-1-1s-1 .45-1 1v13c0 1.1.9 2 2 2h10c.55 0 1-.45 1-1s-.45-1-1-1zm5-4V4c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h9c1.1 0 2-.9 2-2zm-2 0H9V4h9v12z"></path>
+                    </svg>
+                    <svg class="icon command__icon-copied" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M9 16.17 5.53 12.7a.996.996 0 1 0-1.41 1.41l4.18 4.18c.39.39 1.02.39 1.41 0L20.29 7.71a.996.996 0 1 0-1.41-1.41L9 16.17z"></path>
+                    </svg>
+                    <span class="command__label-copy">Copy</span>
+                    <span class="command__label-copied">Copied</span>
+                  </button>
+                </div>
+              </div>
+              <hr class="command-group__divider"/>
+              <div class="command">
+                <h3 class="t-title-small">Force push 'feature/signup' branch to origin</h3>
+                <div class="command__box">
+                  <code class="command__code">git push origin feature/signup -f</code>
+                  <button class="command__copy t-label-large" type="button" data-copy="git push origin feature/signup -f" data-label-copied="Copied: Force push 'feature/signup' branch to origin" aria-label="Copy: Force push 'feature/signup' branch to origin">
+                    <svg class="icon command__icon-copy" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M15 20H5V7c0-.55-.45-1-1-1s-1 .45-1 1v13c0 1.1.9 2 2 2h10c.55 0 1-.45 1-1s-.45-1-1-1zm5-4V4c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h9c1.1 0 2-.9 2-2zm-2 0H9V4h9v12z"></path>
+                    </svg>
+                    <svg class="icon command__icon-copied" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M9 16.17 5.53 12.7a.996.996 0 1 0-1.41 1.41l4.18 4.18c.39.39 1.02.39 1.41 0L20.29 7.71a.996.996 0 1 0-1.41-1.41L9 16.17z"></path>
+                    </svg>
+                    <span class="command__label-copy">Copy</span>
+                    <span class="command__label-copied">Copied</span>
+                  </button>
+                </div>
+              </div>
+              <hr class="command-group__divider"/>
+              <div class="command">
+                <h3 class="t-title-small">Force push 'develop' branch to origin</h3>
+                <div class="command__box">
+                  <code class="command__code">git push origin develop --force</code>
+                  <button class="command__copy t-label-large" type="button" data-copy="git push origin develop --force" data-label-copied="Copied: Force push 'develop' branch to origin" aria-label="Copy: Force push 'develop' branch to origin">
+                    <svg class="icon command__icon-copy" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M15 20H5V7c0-.55-.45-1-1-1s-1 .45-1 1v13c0 1.1.9 2 2 2h10c.55 0 1-.45 1-1s-.45-1-1-1zm5-4V4c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h9c1.1 0 2-.9 2-2zm-2 0H9V4h9v12z"></path>
+                    </svg>
+                    <svg class="icon command__icon-copied" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M9 16.17 5.53 12.7a.996.996 0 1 0-1.41 1.41l4.18 4.18c.39.39 1.02.39 1.41 0L20.29 7.71a.996.996 0 1 0-1.41-1.41L9 16.17z"></path>
+                    </svg>
+                    <span class="command__label-copy">Copy</span>
+                    <span class="command__label-copied">Copied</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="command-group">
+            <div class="command-group__title"><h2 class="t-headline-small">General</h2><span class="t-label-small">1</span></div>
+            <div class="command-group__list">
+              <div class="command">
+                <h3 class="t-title-small">Switch to superuser (root)</h3>
+                <div class="command__box">
+                  <code class="command__code">sudo -s</code>
+                  <button class="command__copy t-label-large" type="button" data-copy="sudo -s" data-label-copied="Copied: Switch to superuser (root)" aria-label="Copy: Switch to superuser (root)">
+                    <svg class="icon command__icon-copy" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M15 20H5V7c0-.55-.45-1-1-1s-1 .45-1 1v13c0 1.1.9 2 2 2h10c.55 0 1-.45 1-1s-.45-1-1-1zm5-4V4c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h9c1.1 0 2-.9 2-2zm-2 0H9V4h9v12z"></path>
+                    </svg>
+                    <svg class="icon command__icon-copied" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+                      <path d="M9 16.17 5.53 12.7a.996.996 0 1 0-1.41 1.41l4.18 4.18c.39.39 1.02.39 1.41 0L20.29 7.71a.996.996 0 1 0-1.41-1.41L9 16.17z"></path>
+                    </svg>
+                    <span class="command__label-copy">Copy</span>
+                    <span class="command__label-copied">Copied</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="visually-hidden" aria-live="polite" data-copy-status></div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="content-width site-footer__inner">
+        <div class="site-footer__contact">
+          <div class="site-footer__heading">
+            <span class="eyebrow t-label-small site-footer__eyebrow">Contact</span>
+            <h2 class="site-footer__title t-headline-large t-tablet-display-medium">Let's talk about your next app.</h2>
+            <a class="site-footer__email" href="mailto:fireserdun@gmail.com">fireserdun@gmail.com</a>
+          </div>
+          <div class="site-footer__socials">
+            <a class="site-footer__social t-label-large" rel="noopener" href="https://t.me/ISerdun" target="_blank">Telegram</a>
+            <a class="site-footer__social t-label-large" rel="noopener" href="https://github.com/SERDUN" target="_blank">Github</a>
+            <a class="site-footer__social t-label-large" rel="noopener" href="https://www.linkedin.com/in/serdun" target="_blank">Linkedin</a>
+            <a class="site-footer__social t-label-large" rel="noopener" href="https://www.instagram.com/i_serdun" target="_blank">Instagram</a>
+            <a class="site-footer__social t-label-large" rel="noopener" href="https://facebook.com/100014314170900" target="_blank">Facebook</a>
+          </div>
+        </div>
+        <div class="site-footer__bottom">
+          <div class="site-footer__glory t-body-small"><span class="site-footer__flag" aria-hidden="true"></span><span>Glory to Ukraine</span></div>
+          <nav class="site-footer__links">
+            <a class="site-footer__link t-body-small" href="/portfolio">Projects</a>
+            <a class="site-footer__link t-body-small" href="/useful">Useful commands</a>
+            <a class="site-footer__link t-body-small" rel="noopener" href="https://github.com/SERDUN/my_portfolio" target="_blank">Source on GitHub</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+    <div id="mobile-menu" class="mobile-menu" popover>
+      <div class="mobile-menu__handle" aria-hidden="true"></div>
+      <nav>
+        <a class="mobile-menu__item t-title-large" href="/"><span>Home</span></a>
+        <a class="mobile-menu__item t-title-large" href="/portfolio"><span>Projects</span></a>
+        <a class="mobile-menu__item t-title-large" href="/contacts"><span>Contact</span></a>
+        <a class="mobile-menu__item mobile-menu__item--selected t-title-large" aria-current="page" href="/useful">
+          <span>Useful</span>
+          <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="24px" height="24px">
+            <path d="M9 16.17 5.53 12.7a.996.996 0 1 0-1.41 1.41l4.18 4.18c.39.39 1.02.39 1.41 0L20.29 7.71a.996.996 0 1 0-1.41-1.41L9 16.17z"></path>
+          </svg>
+        </a>
+      </nav>
+      <a class="pill pill--filled t-label-large mobile-menu__cv" rel="noopener" href="https://drive.google.com/file/d/1k1ToNQdIbi_jLq9UgeO7i1JdntXrmkbI/view?usp=sharing" target="_blank">
+        <span>Download CV</span>
+        <svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24" width="18px" height="18px">
+          <path d="M11 5v11.17l-4.88-4.88c-.39-.39-1.03-.39-1.42 0a.996.996 0 0 0 0 1.41l6.59 6.59c.39.39 1.02.39 1.41 0l6.59-6.59a.996.996 0 1 0-1.41-1.41L13 16.17V5c0-.55-.45-1-1-1s-1 .45-1 1z"></path>
+        </svg>
+      </a>
+    </div>
+  </body>
+</html>

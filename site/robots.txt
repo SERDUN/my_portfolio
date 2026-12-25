@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://serdun.online/sitemap.xml

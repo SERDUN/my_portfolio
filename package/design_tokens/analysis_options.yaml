@@ -1,8 +1,0 @@
-include: package:lints/recommended.yaml
-
-analyzer:
-  errors:
-    depend_on_referenced_packages: error
-
-formatter:
-  page_width: 120
