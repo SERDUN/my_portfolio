@@ -106,10 +106,50 @@ test('every page has its language, title, description, one h1 and a viewport', (
   });
 });
 
-test('titles are unique within a language', () => {
-  for (const lang of ['en', 'uk']) {
-    const titles = content.filter((page) => page.lang === lang).map((page) => page.html.match(/<title>([^<]+)/)[1]);
-    assert.deepEqual(titles.filter((title, i) => titles.indexOf(title) !== i), []);
+test('titles and descriptions are unique and fit a search result', () => {
+  const title = (page) => page.html.match(/<title>([^<]+)/)[1].replaceAll('&amp;', '&');
+  const description = (page) => page.all('meta', { name: 'description' })[0].attrs.content;
+  for (const read of [title, description]) {
+    const texts = content.map(read);
+    assert.deepEqual(texts.filter((text, i) => texts.indexOf(text) !== i), []);
+  }
+  each(content, (page) => {
+    assert.ok(title(page).length <= 70, `title has ${title(page).length} characters`);
+    const length = description(page).length;
+    assert.ok(length >= 40 && length <= 170, `description has ${length} characters`);
+  });
+});
+
+test('home and project pages carry valid structured data', () => {
+  each(content, (page) => {
+    const blocks = [...page.html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(([, json]) => JSON.parse(json));
+    const isHome = page.url === '/' || page.url === '/uk';
+    const isProject = /\/portfolio\/./.test(page.url);
+    assert.equal(blocks.length, isHome || isProject ? 1 : 0, 'JSON-LD blocks');
+    if (isHome) assert.equal(blocks[0].mainEntity['@type'], 'Person');
+    if (isProject) {
+      const [work, crumbs] = blocks[0]['@graph'];
+      assert.equal(work.url, ORIGIN + page.url);
+      assert.equal(work.description, page.all('meta', { name: 'description' })[0].attrs.content);
+      assert.equal(crumbs.itemListElement.at(-1).item, ORIGIN + page.url);
+    }
+  });
+});
+
+test('store buttons lead to the store they name', () => {
+  each(pages, (page) => {
+    for (const [, href, label] of page.html.matchAll(/<a [^>]*href="([^"]+)"[^>]*>\s*<span>(Google Play|App Store)<\/span>/g)) {
+      const host = label === 'App Store' ? 'https://apps.apple.com/' : 'https://play.google.com/';
+      assert.ok(href.startsWith(host), `${label} button opens ${href}`);
+    }
+  });
+});
+
+test('redirects lead from old addresses to existing pages', () => {
+  for (const line of read('_redirects').split('\n').filter((text) => text && !text.startsWith('#'))) {
+    const [from, to, status] = line.split(/\s+/);
+    assert.equal(status, '301', line);
+    assert.ok(byUrl.has(to) && !byUrl.has(from), line);
   }
 });
 
