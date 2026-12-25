@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "my-portfolio",
+  "compatibility_date": "2026-12-01",
+  // Assets only: there is no Worker script, Cloudflare just serves site/.
+  "assets": {
+    "directory": "./site",
+    // /portfolio/index.html answers at /portfolio, as canonical links say.
+    "html_handling": "drop-trailing-slash",
+    // The nearest 404.html up the tree, with status 404.
+    "not_found_handling": "404-page"
+  }
+}
